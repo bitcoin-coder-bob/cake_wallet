@@ -42,6 +42,10 @@ class ZkoolTx {
   String? get to => _txAccount.outputs.firstOrNull?.address;
   Iterable<String> get outputAddresses =>
       _txAccount.outputs.map((final o) => o.address).whereType<String>();
+  Iterable<({String address, int pool, BigInt value})> get outputsWithAddress =>
+      _txAccount.outputs
+          .where((final o) => o.address.isNotEmpty)
+          .map((final o) => (address: o.address, pool: o.pool, value: o.value));
   Iterable<int> get spendPools => _txAccount.spends.map((final s) => s.pool);
   Iterable<int> get notePools => _txAccount.notes.map((final n) => n.pool);
   String? get memo => _txAccount.memos.firstOrNull?.memo;

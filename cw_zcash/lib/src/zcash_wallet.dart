@@ -504,13 +504,12 @@ abstract class ZcashWalletBase
         .whereType<String>()
         .where((final m) => m.isNotEmpty)
         .firstOrNull;
-    final to = accountNotes
-        .map((final n) => n.address)
-        .whereType<String>()
-        .where((final a) => a.isNotEmpty)
-        .firstOrNull;
+    final recipientAddresses = _recipientAddresses(
+      accountNotes.map((final n) => n.address).whereType<String>(),
+      direction,
+    );
 
-    return ZcashTransactionInfo(
+    final info = ZcashTransactionInfo(
       id: ZcashWalletService.normalizeTxId(tx.txid),
       amount: Money(netValue.abs(), currency),
       fee: Money.zero(currency),
@@ -519,9 +518,13 @@ abstract class ZcashWalletBase
       date: DateTime.now(),
       height: 0,
       confirmations: 0,
-      to: to ?? "",
+      to: recipientAddresses.isEmpty ? '' : recipientAddresses.first,
       memo: memo,
     );
+    if (recipientAddresses.isNotEmpty) {
+      info.outputAddresses = recipientAddresses;
+    }
+    return info;
   }
 
   ZcashTransactionInfo _zcashInfoFromZkoolTx(
@@ -536,21 +539,30 @@ abstract class ZcashWalletBase
     final confirmations =
         tx.height > 0 && currentHeight > 0 ? currentHeight - tx.height + 1 : 0;
     final memo = extraMemo != null ? "${tx.memo ?? ''}\n$extraMemo".trim() : tx.memo;
-    return ZcashTransactionInfo(
+    final direction = directionOverride ?? tx.direction;
+    final recipientAddresses = _recipientAddresses(
+      _paymentOutputAddresses(tx),
+      direction,
+    );
+    final info = ZcashTransactionInfo(
       id: tx.txHash,
       amount: Money(amountOverride ?? tx.value, currency),
       fee: Money.zero(currency),
-      direction: directionOverride ?? tx.direction,
+      direction: direction,
       isPending: tx.height == 0,
       date: tx.time,
       height: tx.height,
       confirmations: confirmations,
-      to: tx.to ?? "",
+      to: recipientAddresses.isEmpty ? '' : recipientAddresses.first,
       memo: memo?.isNotEmpty == true ? memo : null,
       txType: tx.type,
       isRotationReceive: isRotationReceive,
       isShieldAction: isShieldAction,
     );
+    if (recipientAddresses.isNotEmpty) {
+      info.outputAddresses = recipientAddresses;
+    }
+    return info;
   }
 
   bool _isShieldActionTx(
@@ -639,13 +651,27 @@ abstract class ZcashWalletBase
   }
 
   bool _addressBelongsToWallet(final String addr) {
+    final addrs = walletAddresses;
+    if (addrs.containsAddress(addr) ||
+        addrs.hiddenAddresses.contains(addr) ||
+        addrs.usedAddresses.contains(addr)) {
+      return true;
+    }
+    for (final infos in addrs.addressInfos.values) {
+      for (final info in infos) {
+        if (info.address == addr) {
+          return true;
+        }
+      }
+    }
     for (final own in [
-      walletAddresses.orchardAddress,
-      walletAddresses.unifiedAddress,
-      walletAddresses.saplingAddress,
-      walletAddresses.transparentAddress,
+      addrs.orchardAddress,
+      addrs.unifiedAddress,
+      addrs.saplingAddress,
+      addrs.transparentAddress,
+      addrs.address,
     ]) {
-      if (own == null || own.isEmpty) {
+      if (own == null || own.isEmpty || own.startsWith('unknown ')) {
         continue;
       }
       if (addr == own || addr.startsWith(own) || own.startsWith(addr)) {
@@ -653,6 +679,90 @@ abstract class ZcashWalletBase
       }
     }
     return false;
+  }
+
+  List<String> _paymentOutputAddresses(final ZkoolTx tx) {
+    final all = tx.outputsWithAddress.toList();
+    final external = all.where((final o) => !_addressBelongsToWallet(o.address)).toList();
+    final outputs = external.isNotEmpty ? external : all;
+    final transparent =
+        outputs.where((final o) => o.pool == NotePool.transparent.index).toList();
+    if (transparent.length >= 2) {
+      return transparent.map((final o) => o.address).toList();
+    }
+    return outputs.map((final o) => o.address).toList();
+  }
+
+  List<String> _recipientAddresses(
+    final Iterable<String> raw,
+    final TransactionDirection direction,
+  ) {
+    final seen = <String>{};
+    final addresses = [
+      for (final address in raw)
+        if (address.trim().isNotEmpty && seen.add(address.trim())) address.trim(),
+    ];
+    if (addresses.isEmpty) {
+      return [];
+    }
+
+    final external = direction == TransactionDirection.incoming
+        ? addresses
+        : [
+            for (final address in addresses)
+              if (!_addressBelongsToWallet(address)) address,
+          ];
+    final list = external.isNotEmpty ? external : addresses;
+    if (list.isEmpty) {
+      return [];
+    }
+
+    final embedded = {
+      for (final address in list)
+        if (address.startsWith('u')) ..._uaReceivers(address),
+    };
+    var result = embedded.isEmpty
+        ? list
+        : [
+            for (final address in list)
+              if (address.startsWith('u') || !embedded.contains(address)) address,
+          ];
+    if (result.isEmpty) {
+      result = list;
+    }
+
+    final standalone = [
+      for (final address in result)
+        if (!address.startsWith('u') && !embedded.contains(address)) address,
+    ];
+    if (standalone.length >= 2) {
+      result = standalone;
+    }
+
+    if (direction == TransactionDirection.incoming) {
+      return [
+        result.firstWhere(
+          (final a) => a.startsWith('u'),
+          orElse: () => result.firstWhere(
+            (final a) => a.startsWith('z'),
+            orElse: () => result.first,
+          ),
+        ),
+      ];
+    }
+    return result;
+  }
+
+  Set<String> _uaReceivers(final String ua) {
+    try {
+      final receivers = zkool_account.receiversFromUa(ua: ua, c: ZcashWalletBase.c);
+      return {
+        for (final address in [receivers.taddr, receivers.saddr, receivers.oaddr])
+          if (address != null && address.isNotEmpty) address,
+      };
+    } catch (_) {
+      return {};
+    }
   }
 
   @override
