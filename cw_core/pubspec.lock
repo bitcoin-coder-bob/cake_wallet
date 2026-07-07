@@ -5,18 +5,51 @@ packages:
     dependency: transitive
     description:
       name: _fe_analyzer_shared
-      sha256: "5b7468c326d2f8a4f630056404ca0d291ade42918f4a3c6233618e724f39da8e"
+      sha256: "8d7ff3948166b8ec5da0fbb5962000926b8e02f2ed9b3e51d1738905fbd4c98d"
       url: "https://pub.dev"
     source: hosted
-    version: "92.0.0"
+    version: "93.0.0"
+  adaptive_number:
+    dependency: transitive
+    description:
+      name: adaptive_number
+      sha256: "3a567544e9b5c9c803006f51140ad544aedc79604fd4f3f2c1380003f97c1d77"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.0"
   analyzer:
     dependency: transitive
     description:
       name: analyzer
-      sha256: "70e4b1ef8003c64793a9e268a551a82869a8a96f39deb73dea28084b0e8bf75e"
+      sha256: de7148ed2fcec579b19f122c1800933dfa028f6d9fd38a152b04b1516cec120b
       url: "https://pub.dev"
     source: hosted
-    version: "9.0.0"
+    version: "10.0.1"
+  animated_reorderable_list:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "4a6810d0a912018fb0b193337f46973a478fcc4b"
+      resolved-ref: "4a6810d0a912018fb0b193337f46973a478fcc4b"
+      url: "https://github.com/canopas/animated_reorderable_list"
+    source: git
+    version: "1.3.0"
+  ansicolor:
+    dependency: transitive
+    description:
+      name: ansicolor
+      sha256: "50e982d500bc863e1d703448afdbf9e5a72eb48840a4f766fa361ffd6877055f"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.0.3"
+  archive:
+    dependency: transitive
+    description:
+      name: archive
+      sha256: a96e8b390886ee8abb49b7bd3ac8df6f451c621619f52a26e815fdcf568959ff
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.0.9"
   args:
     dependency: transitive
     description:
@@ -37,10 +70,55 @@ packages:
     dependency: transitive
     description:
       name: async
-      sha256: "758e6d74e971c3e5aceb4110bfd6698efc7f501675bcfe0c775459a8140750eb"
+      sha256: e2eb0491ba5ddb6177742d2da23904574082139b07c1e33b8503b9f46f3e1a37
       url: "https://pub.dev"
     source: hosted
-    version: "2.13.0"
+    version: "2.13.1"
+  awesome_dialog:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "0297e96e76afea95620de8f9eb6181399e905ef7"
+      resolved-ref: "0297e96e76afea95620de8f9eb6181399e905ef7"
+      url: "https://github.com/marcos930807/awesomeDialogs"
+    source: git
+    version: "3.2.1"
+  base32:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "6ed989354aee7865ee74f3f1802268dd81bb234d"
+      resolved-ref: "6ed989354aee7865ee74f3f1802268dd81bb234d"
+      url: "https://github.com/Daegalus/dart-base32"
+    source: git
+    version: "2.1.3"
+  base58check:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "240913d11885ee80506ff6f51033ddf527106086"
+      resolved-ref: "240913d11885ee80506ff6f51033ddf527106086"
+      url: "https://github.com/dartcoin/base58check"
+    source: git
+    version: "2.0.0"
+  base_x:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: b434cc7890337af7c04004c681018a2f32689217
+      resolved-ref: b434cc7890337af7c04004c681018a2f32689217
+      url: "https://github.com/litaoh/base-x"
+    source: git
+    version: "2.0.1"
+  basic_utils:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "6d85eda8fe6ec5cc6dbc0b98a160432bbb376686"
+      resolved-ref: "6d85eda8fe6ec5cc6dbc0b98a160432bbb376686"
+      url: "https://github.com/Ephenodrom/Dart-Basic-Utils"
+    source: git
+    version: "5.7.0"
   bech32:
     dependency: "direct main"
     description:
@@ -50,6 +128,60 @@ packages:
       url: "https://github.com/cake-tech/bech32.git"
     source: git
     version: "0.2.2"
+  bip32:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: c851c46cf5a6ade3190fcf7b32ff9a590f73b028
+      resolved-ref: c851c46cf5a6ade3190fcf7b32ff9a590f73b028
+      url: "https://github.com/dart-bitcoin/bip32-dart"
+    source: git
+    version: "2.0.0"
+  bip340:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: bbab1a01b6b6ab7c18f26294febb3bee38b24798
+      resolved-ref: bbab1a01b6b6ab7c18f26294febb3bee38b24798
+      url: "https://github.com/fiatjaf/dart-bip340"
+    source: git
+    version: "0.2.0"
+  bip39:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "3633daa2026b98c523ae9a091322be2903f7a8ab"
+      resolved-ref: "3633daa2026b98c523ae9a091322be2903f7a8ab"
+      url: "https://github.com/anicdh/bip39"
+    source: git
+    version: "1.0.6"
+  bitcoin_base:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: cake-update-v11
+      resolved-ref: bda0e2904effa799ec835b4578cc3fc5d31caa78
+      url: "https://github.com/cake-tech/bitcoin_base"
+    source: git
+    version: "4.7.0"
+  bloc:
+    dependency: "direct overridden"
+    description:
+      path: "packages/bloc"
+      ref: "60892540c1faec3fd01cc8c8fea378a59cf42e3d"
+      resolved-ref: "60892540c1faec3fd01cc8c8fea378a59cf42e3d"
+      url: "https://github.com/felangel/bloc"
+    source: git
+    version: "9.2.1"
+  bloc_concurrency:
+    dependency: "direct overridden"
+    description:
+      path: "packages/bloc_concurrency"
+      ref: "13dbe0ce078e7efaebb54b37489879daeb57459d"
+      resolved-ref: "13dbe0ce078e7efaebb54b37489879daeb57459d"
+      url: "https://github.com/felangel/bloc"
+    source: git
+    version: "0.3.0"
   blockchain_utils:
     dependency: "direct main"
     description:
@@ -59,62 +191,132 @@ packages:
       url: "https://github.com/cake-tech/blockchain_utils"
     source: git
     version: "3.3.0"
+  bluez:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: f02727e93b61585ea6c5a6a18ebf84b7374a71d3
+      resolved-ref: f02727e93b61585ea6c5a6a18ebf84b7374a71d3
+      url: "https://github.com/canonical/bluez.dart"
+    source: git
+    version: "0.8.3"
   boolean_selector:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: boolean_selector
-      sha256: "8aab1771e1243a5063b8b0ff68042d67334e3feab9e95b9490f9a6ebf73b42ea"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/boolean_selector"
+      ref: b1312b18df67b0be3101ca15c03dfd8d7c9383bb
+      resolved-ref: b1312b18df67b0be3101ca15c03dfd8d7c9383bb
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "2.1.2"
+  borsh_annotation:
+    dependency: "direct overridden"
+    description:
+      path: "packages/borsh_annotation"
+      ref: ab60e9d4c7d7271037597154ad2a835812054ed6
+      resolved-ref: ab60e9d4c7d7271037597154ad2a835812054ed6
+      url: "https://github.com/espresso-cash/espresso-cash-public"
+    source: git
+    version: "0.3.2"
+  bs58:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "637d7b4bef20ac4edb553ef20e40725c4a213736"
+      resolved-ref: "637d7b4bef20ac4edb553ef20e40725c4a213736"
+      url: "https://github.com/litaoh/base58"
+    source: git
+    version: "1.0.2"
+  bs58check:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "1216b214e26332ccc4a3de4c9eac87de7fd47b5a"
+      resolved-ref: "1216b214e26332ccc4a3de4c9eac87de7fd47b5a"
+      url: "https://github.com/MrCyjaneK/bs58check"
+    source: git
+    version: "1.0.2"
+  bubble:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "6a90afbbb8fee0dccfd7843248c74c1f8460e813"
+      resolved-ref: "6a90afbbb8fee0dccfd7843248c74c1f8460e813"
+      url: "https://github.com/vi-k/bubble"
+    source: git
+    version: "1.2.1"
+  buffer:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "96be675b6f2bbca859a13da6c5f551ffd7eebc1c"
+      resolved-ref: "96be675b6f2bbca859a13da6c5f551ffd7eebc1c"
+      url: "https://github.com/isoos/buffer"
+    source: git
+    version: "1.2.3"
   build:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: build
-      sha256: a156715e7cd728130c592f30552575908aae5b100005fbc1f0fb16b3c03a3d10
-      url: "https://pub.dev"
-    source: hosted
+      path: build
+      ref: "4e0f6c07b40f8ebd98af5f897fae2da4001c4242"
+      resolved-ref: "4e0f6c07b40f8ebd98af5f897fae2da4001c4242"
+      url: "https://github.com/dart-lang/build"
+    source: git
     version: "4.0.6"
-  build_config:
-    dependency: transitive
+  build_cli_annotations:
+    dependency: "direct overridden"
     description:
-      name: build_config
-      sha256: "4070d2a59f8eec34c97c86ceb44403834899075f66e8a9d59706f8e7834f6f71"
-      url: "https://pub.dev"
-    source: hosted
+      path: build_cli_annotations
+      ref: d01ba0ba11a73b4e541ff65508ae55842a8f887f
+      resolved-ref: d01ba0ba11a73b4e541ff65508ae55842a8f887f
+      url: "https://github.com/kevmoo/build_cli"
+    source: git
+    version: "2.1.1"
+  build_config:
+    dependency: "direct overridden"
+    description:
+      path: build_config
+      ref: b3cad44608d52abe47f7d3c4bd2928eb34737d15
+      resolved-ref: b3cad44608d52abe47f7d3c4bd2928eb34737d15
+      url: "https://github.com/dart-lang/build"
+    source: git
     version: "1.3.0"
   build_daemon:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: build_daemon
-      sha256: "8e928697a82be082206edb0b9c99c5a4ad6bc31c9e9b8b2f291ae65cd4a25daa"
-      url: "https://pub.dev"
-    source: hosted
-    version: "4.0.4"
+      path: build_daemon
+      ref: "69dbcff9bf79ab159578ab1acd466345ffd47c97"
+      resolved-ref: "69dbcff9bf79ab159578ab1acd466345ffd47c97"
+      url: "https://github.com/dart-lang/build"
+    source: git
+    version: "4.1.1"
   build_runner:
     dependency: "direct dev"
     description:
-      name: build_runner
-      sha256: "1523ce62448ebac2c15a8ba5fbad8acac169788658a7dd2a1c2d9c2a9318b9a6"
-      url: "https://pub.dev"
-    source: hosted
+      path: build_runner
+      ref: a6347668a593ca6036b91f07f8f95d9eb6da6da5
+      resolved-ref: a6347668a593ca6036b91f07f8f95d9eb6da6da5
+      url: "https://github.com/dart-lang/build"
+    source: git
     version: "2.15.0"
   built_collection:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: built_collection
-      sha256: "376e3dd27b51ea877c28d525560790aee2e6fbb5f20e2f85d5081027d94e2100"
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: "8153cc41299a28e4426b22959f87dca0f7f8cd19"
+      resolved-ref: "8153cc41299a28e4426b22959f87dca0f7f8cd19"
+      url: "https://github.com/google/built_collection.dart"
+    source: git
     version: "5.1.1"
   built_value:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: built_value
-      sha256: "082001b5c3dc495d4a42f1d5789990505df20d8547d42507c29050af6933ee27"
-      url: "https://pub.dev"
-    source: hosted
-    version: "8.10.1"
+      path: built_value
+      ref: e5b9355b2631af294eb2e7ded4ea3db35737743e
+      resolved-ref: e5b9355b2631af294eb2e7ded4ea3db35737743e
+      url: "https://github.com/google/built_value.dart"
+    source: git
+    version: "8.12.6"
   cake_backup:
     dependency: "direct main"
     description:
@@ -125,77 +327,194 @@ packages:
     source: git
     version: "1.0.0+1"
   characters:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: characters
-      sha256: faf38497bda5ead2a8c7615f4f7939df04333478bf32e4173fcb06d428b5716b
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/characters"
+      ref: b59ecf4ceebe6153e1c0166b7c9a7fdd9458a89d
+      resolved-ref: b59ecf4ceebe6153e1c0166b7c9a7fdd9458a89d
+      url: "https://github.com/dart-lang/core"
+    source: git
     version: "1.4.1"
   checked_yaml:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: checked_yaml
-      sha256: feb6bed21949061731a7a75fc5d2aa727cf160b91af9a3e464c5e3a32e28b5ff
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.0.3"
+      path: checked_yaml
+      ref: d30c2fdb0598d548c25705931531842957623fdd
+      resolved-ref: d30c2fdb0598d548c25705931531842957623fdd
+      url: "https://github.com/google/json_serializable.dart"
+    source: git
+    version: "2.0.4"
+  cli_config:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/cli_config"
+      ref: "378790dd8cdaecd8cb48283de445f7cf80419cc0"
+      resolved-ref: "378790dd8cdaecd8cb48283de445f7cf80419cc0"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "0.2.0"
+  cli_util:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/cli_util"
+      ref: d7a7e2ebba2fdc25e78000a1af08508b60beb7fc
+      resolved-ref: d7a7e2ebba2fdc25e78000a1af08508b60beb7fc
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "0.4.2"
   clock:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: clock
-      sha256: fddb70d9b5277016c77a80201021d40a2247104d9f4aa7bab7157b7e3f05b84b
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/clock"
+      ref: "04f7512ab6d7d554e33abd124a41e2aeec97dcbd"
+      resolved-ref: "04f7512ab6d7d554e33abd124a41e2aeec97dcbd"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "1.1.2"
+  code_assets:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/code_assets"
+      ref: fca756b953bc94f109039dd553f0bc18de620338
+      resolved-ref: fca756b953bc94f109039dd553f0bc18de620338
+      url: "https://github.com/dart-lang/native"
+    source: git
+    version: "1.2.1"
+  code_builder:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/code_builder"
+      ref: "125b9a9a5556fa88ecec26f649e1cddb1623aa2f"
+      resolved-ref: "125b9a9a5556fa88ecec26f649e1cddb1623aa2f"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "4.11.1"
   collection:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: collection
-      sha256: "2f5709ae4d3d59dd8f7cd309b4e023046b57d8a6c82130785d2b0e5868084e76"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/collection"
+      ref: dec28c1d477cd191e2af868579817b926b07d9f5
+      resolved-ref: dec28c1d477cd191e2af868579817b926b07d9f5
+      url: "https://github.com/dart-lang/core"
+    source: git
     version: "1.19.1"
+  connectivity_plus:
+    dependency: "direct overridden"
+    description:
+      path: "packages/connectivity_plus/connectivity_plus"
+      ref: "9f03424b7916b195ec6a4bebe4cc1a310ba40d4a"
+      resolved-ref: "9f03424b7916b195ec6a4bebe4cc1a310ba40d4a"
+      url: "https://github.com/fluttercommunity/plus_plugins"
+    source: git
+    version: "6.1.5"
+  connectivity_plus_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/connectivity_plus/connectivity_plus_platform_interface"
+      ref: c46ab89942b2be24aedf79555f247c566d99777f
+      resolved-ref: c46ab89942b2be24aedf79555f247c566d99777f
+      url: "https://github.com/fluttercommunity/plus_plugins"
+    source: git
+    version: "2.1.0"
+  console:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: f391b6d289490e1735566c63fe539d1c3fc40818
+      resolved-ref: f391b6d289490e1735566c63fe539d1c3fc40818
+      url: "https://github.com/DirectMyFile/console.dart"
+    source: git
+    version: "4.1.0"
   convert:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: convert
-      sha256: b30acd5944035672bc15c6b7a8b47d773e41e2f17de064350988c5d02adb1c68
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/convert"
+      ref: "16f396fcf87da1db940187db3564b3a490015678"
+      resolved-ref: "16f396fcf87da1db940187db3564b3a490015678"
+      url: "https://github.com/dart-lang/core"
+    source: git
     version: "3.1.2"
+  coverage:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/coverage"
+      ref: "176ad7aea84d9fccc5c17795568ea2165a0414f9"
+      resolved-ref: "176ad7aea84d9fccc5c17795568ea2165a0414f9"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "1.15.1"
+  cross_file:
+    dependency: "direct overridden"
+    description:
+      path: "packages/cross_file"
+      ref: b967797f07f1e4fc4fb264f5c8e5181b1385d9d9
+      resolved-ref: b967797f07f1e4fc4fb264f5c8e5181b1385d9d9
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.3.5+4"
   crypto:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: crypto
-      sha256: "1e445881f28f22d6140f181e07737b22f1e099a5e1ff94b0af2f9e4a463f4855"
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.0.6"
+      path: "pkgs/crypto"
+      ref: e6c3810cdbbd6b483973f4685e950644114b495e
+      resolved-ref: e6c3810cdbbd6b483973f4685e950644114b495e
+      url: "https://github.com/dart-lang/core"
+    source: git
+    version: "3.0.7"
   cryptography:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: cryptography
-      sha256: d146b76d33d94548cf035233fbc2f4338c1242fa119013bead807d033fc4ae05
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.7.0"
+      path: cryptography
+      ref: "87f42fad6f7f120feb8e47854164016ceac3dfd0"
+      resolved-ref: "87f42fad6f7f120feb8e47854164016ceac3dfd0"
+      url: "https://github.com/dint-dev/cryptography"
+    source: git
+    version: "2.9.0"
+  csslib:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/csslib"
+      ref: "91a840b6bc02e5e4b57fb55a047267923b894c89"
+      resolved-ref: "91a840b6bc02e5e4b57fb55a047267923b894c89"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "1.0.2"
   cupertino_icons:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: cupertino_icons
-      sha256: ba631d1c7f7bef6b729a622b7b752645a2d076dba9976925b8f25725a30e1ee6
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.0.8"
+      path: "third_party/packages/cupertino_icons"
+      ref: f330175dbf168a7bf94a127c492e025b4cc0bfba
+      resolved-ref: f330175dbf168a7bf94a127c492e025b4cc0bfba
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.0.9"
   dart_style:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: dart_style
-      sha256: a9c30492da18ff84efe2422ba2d319a89942d93e58eb0b73d32abe822ef54b7b
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.1.3"
+      path: "."
+      ref: a0f21e86a7a0ba52f11f46e3ed2ad1144616b512
+      resolved-ref: a0f21e86a7a0ba52f11f46e3ed2ad1144616b512
+      url: "https://github.com/dart-lang/dart_style"
+    source: git
+    version: "3.1.7"
+  dart_varuint_bitcoin:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "51f9656d5937659c9f034cb0910dd0144459f137"
+      resolved-ref: "51f9656d5937659c9f034cb0910dd0144459f137"
+      url: "https://github.com/dart-bitcoin-lib/dart-varuint-bitcoin"
+    source: git
+    version: "1.0.3"
+  dbus:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "54b2dad9d48fac9d2bd04268a570b4ccf25bba20"
+      resolved-ref: "54b2dad9d48fac9d2bd04268a570b4ccf25bba20"
+      url: "https://github.com/canonical/dbus.dart"
+    source: git
+    version: "0.7.12"
   decimal:
     dependency: "direct main"
     description:
@@ -204,191 +523,1126 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.3.3"
+  device_info_plus:
+    dependency: "direct overridden"
+    description:
+      path: "packages/device_info_plus/device_info_plus"
+      ref: "83f86a357da31c7e9c47ee668fe3142bafea9c91"
+      resolved-ref: "83f86a357da31c7e9c47ee668fe3142bafea9c91"
+      url: "https://github.com/fluttercommunity/plus_plugins"
+    source: git
+    version: "9.1.2"
+  device_info_plus_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/device_info_plus/device_info_plus_platform_interface"
+      ref: "1b37ba220c99b16693991042c3fcc69eae98864a"
+      resolved-ref: "1b37ba220c99b16693991042c3fcc69eae98864a"
+      url: "https://github.com/fluttercommunity/plus_plugins"
+    source: git
+    version: "7.0.3"
+  devicelocale:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "3ed4bcc443a40da200af162f4b97d63d7b00d291"
+      resolved-ref: "3ed4bcc443a40da200af162f4b97d63d7b00d291"
+      url: "https://github.com/magnatronus/flutter-devicelocale"
+    source: git
+    version: "0.8.1"
+  dio:
+    dependency: "direct overridden"
+    description:
+      path: dio
+      ref: e11fef1d868b4022caeada16bac95b5f7d215b8d
+      resolved-ref: e11fef1d868b4022caeada16bac95b5f7d215b8d
+      url: "https://github.com/cfug/dio"
+    source: git
+    version: "5.10.0"
+  dio_web_adapter:
+    dependency: "direct overridden"
+    description:
+      path: "plugins/web_adapter"
+      ref: fd2fa9e003f3fedd91f5b178096a3611532eea9f
+      resolved-ref: fd2fa9e003f3fedd91f5b178096a3611532eea9f
+      url: "https://github.com/cfug/dio"
+    source: git
+    version: "2.2.0"
+  dotenv:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "08216384e8a03b0aa55e0fcb81f4d03a52f7ea76"
+      resolved-ref: "08216384e8a03b0aa55e0fcb81f4d03a52f7ea76"
+      url: "https://github.com/mockturtl/dotenv"
+    source: git
+    version: "3.0.0"
+  dotted_border:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: b71d69b61cd7376950b17d0e53e9232fe9a2e8a2
+      resolved-ref: b71d69b61cd7376950b17d0e53e9232fe9a2e8a2
+      url: "https://github.com/ajilo297/Flutter-Dotted-Border"
+    source: git
+    version: "2.1.0"
+  easy_stepper:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: cec4390aef9e5ff9fe064a44ed06b4f2c6dae1d2
+      resolved-ref: cec4390aef9e5ff9fe064a44ed06b4f2c6dae1d2
+      url: "https://github.com/ma7moud3osman/easy_stepper"
+    source: git
+    version: "0.8.5+1"
+  ed25519_edwards:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "944daea677c4d7f3abea608f55b34aec93bb79fb"
+      resolved-ref: "944daea677c4d7f3abea608f55b34aec93bb79fb"
+      url: "https://github.com/Tougee/ed25519"
+    source: git
+    version: "0.3.1"
+  ed25519_hd_key:
+    dependency: transitive
+    description:
+      name: ed25519_hd_key
+      sha256: "31e191ec97492873067e46dc9cc0c7d55170559c83a478400feffa0627acaccf"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.3.0"
+  eip1559:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: d1888bf05e99cca1638e7fcc10d7f82d21857f9a
+      resolved-ref: d1888bf05e99cca1638e7fcc10d7f82d21857f9a
+      url: "https://github.com/xclud/dart_eip1559"
+    source: git
+    version: "0.6.2"
+  eip55:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "1dd7172b6d8f7e21f11378a4bf3489a8d1ff890f"
+      resolved-ref: "1dd7172b6d8f7e21f11378a4bf3489a8d1ff890f"
+      url: "https://github.com/xclud/dart_eip55"
+    source: git
+    version: "1.0.2"
   encrypt:
     dependency: "direct main"
     description:
-      name: encrypt
-      sha256: "62d9aa4670cc2a8798bab89b39fc71b6dfbacf615de6cf5001fb39f7e4a996a2"
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.0.3"
-  fake_async:
-    dependency: transitive
+      path: "."
+      ref: "8581b81c060cde1c531e35a6eaa4b7324e9ab813"
+      resolved-ref: "8581b81c060cde1c531e35a6eaa4b7324e9ab813"
+      url: "https://github.com/leocavalcante/encrypt"
+    source: git
+    version: "5.0.2"
+  equatable:
+    dependency: "direct overridden"
     description:
-      name: fake_async
-      sha256: "5368f224a74523e8d2e7399ea1638b37aecfca824a3cc4dfdf77bf1fa905ac44"
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: f98a58960545ba72b51d0eacf746af393a0c6b24
+      resolved-ref: f98a58960545ba72b51d0eacf746af393a0c6b24
+      url: "https://github.com/felangel/equatable"
+    source: git
+    version: "2.1.0"
+  erc20:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "759c4363d1dc9d6a3c2604ceb4261b5bcdfc68b1"
+      resolved-ref: "759c4363d1dc9d6a3c2604ceb4261b5bcdfc68b1"
+      url: "https://github.com/xclud/dart_erc20"
+    source: git
+    version: "1.0.1"
+  eth_sig_util:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "6acd66a126f470b5541f089fdd1c079d35a59c9a"
+      resolved-ref: "6acd66a126f470b5541f089fdd1c079d35a59c9a"
+      url: "https://github.com/wakumo/eth-sig-util"
+    source: git
+    version: "0.0.9"
+  event:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "93e1c474cf736481a0ef07c15a8c8bbdc5f21b60"
+      resolved-ref: "93e1c474cf736481a0ef07c15a8c8bbdc5f21b60"
+      url: "https://github.com/aryehof/dart-event"
+    source: git
+    version: "3.1.0"
+  fake_async:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/fake_async"
+      ref: "82417ab30b95ff471ded4bf6a3eea005ca97774f"
+      resolved-ref: "82417ab30b95ff471ded4bf6a3eea005ca97774f"
+      url: "https://github.com/dart-lang/test"
+    source: git
     version: "1.3.3"
+  fast_base58:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: c2f465da7dd749403cb72954d3e3bd782a34fc5e
+      resolved-ref: c2f465da7dd749403cb72954d3e3bd782a34fc5e
+      url: "https://github.com/maoxs2/dart_fast_base58"
+    source: git
+    version: "0.2.1"
   ffi:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
       name: ffi
-      sha256: "16ed7b077ef01ad6170a3d0c57caa4a112a38d7a2ed5602e0aca9ca6f3d98da6"
+      sha256: "7bf0adc28a23d395f19f3f1eb21dd7cfd1dd9f8e1c50051c069122e6853bc878"
       url: "https://pub.dev"
     source: hosted
-    version: "2.1.3"
+    version: "2.1.0"
+  ffigen:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/ffigen"
+      ref: c837526da8808501b53255caea0364eaa2c84afb
+      resolved-ref: c837526da8808501b53255caea0364eaa2c84afb
+      url: "https://github.com/dart-lang/native"
+    source: git
+    version: "12.0.0"
   file:
     dependency: "direct main"
     description:
-      name: file
-      sha256: a3b4f84adafef897088c160faf7dfffb7696046cb13ae90b508c2cbc95d3b8d4
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/file"
+      ref: "3f7a46606496f826c2f60586ab71c2b7a9bfbf15"
+      resolved-ref: "3f7a46606496f826c2f60586ab71c2b7a9bfbf15"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "7.0.1"
-  fixnum:
-    dependency: transitive
+  file_picker:
+    dependency: "direct overridden"
     description:
-      name: fixnum
-      sha256: b6dc7065e46c974bc7c5f143080a6764ec7a4be6da1285ececdc37be96de53be
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: c414574bc5ac349450f601e7f72c7b9f31b4d087
+      resolved-ref: c414574bc5ac349450f601e7f72c7b9f31b4d087
+      url: "https://github.com/cake-tech/flutter_file_picker.git"
+    source: git
+    version: "8.1.6"
+  file_selector_linux:
+    dependency: "direct overridden"
+    description:
+      path: "packages/file_selector/file_selector_linux"
+      ref: e67b6be3f57927f6831ec41afd3444adb31be3d3
+      resolved-ref: e67b6be3f57927f6831ec41afd3444adb31be3d3
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.9.4"
+  file_selector_macos:
+    dependency: "direct overridden"
+    description:
+      path: "packages/file_selector/file_selector_macos"
+      ref: e67b6be3f57927f6831ec41afd3444adb31be3d3
+      resolved-ref: e67b6be3f57927f6831ec41afd3444adb31be3d3
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.9.5"
+  file_selector_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/file_selector/file_selector_platform_interface"
+      ref: "29211e8b56107f477d4521dd30e8ad713007860e"
+      resolved-ref: "29211e8b56107f477d4521dd30e8ad713007860e"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.7.0"
+  file_selector_windows:
+    dependency: "direct overridden"
+    description:
+      path: "packages/file_selector/file_selector_windows"
+      ref: "18b9cc5f2b0820cb6164f0150958ba76db75c61a"
+      resolved-ref: "18b9cc5f2b0820cb6164f0150958ba76db75c61a"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.9.3+5"
+  fixed:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "1bdd715b95d8ed9c7fdffa6735bdcf2bf5ff8e65"
+      resolved-ref: "1bdd715b95d8ed9c7fdffa6735bdcf2bf5ff8e65"
+      url: "https://github.com/onepub-dev/fixed"
+    source: git
+    version: "5.3.4"
+  fixnum:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/fixnum"
+      ref: "17d1b2cd13991f3cf844886db1c7ad18910a8908"
+      resolved-ref: "17d1b2cd13991f3cf844886db1c7ad18910a8908"
+      url: "https://github.com/dart-lang/core"
+    source: git
     version: "1.1.1"
+  fixnum_nanodart:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "332e879371f175b52f688383d6ff795609aece85"
+      resolved-ref: "332e879371f175b52f688383d6ff795609aece85"
+      url: "https://github.com/MrCyjaneK/fixnum_nanodart"
+    source: git
+    version: "1.0.0"
+  fl_chart:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: be14b9722b7f18310c869c930562b7871b0165ed
+      resolved-ref: be14b9722b7f18310c869c930562b7871b0165ed
+      url: "https://github.com/imaNNeo/fl_chart"
+    source: git
+    version: "0.70.2"
+  flat_buffers:
+    dependency: "direct overridden"
+    description:
+      path: dart
+      ref: a783bc92679248d6be3e2ca24b6fe88fcbe6f57b
+      resolved-ref: a783bc92679248d6be3e2ca24b6fe88fcbe6f57b
+      url: "https://github.com/google/flatbuffers"
+    source: git
+    version: "2.0.5"
   flutter:
     dependency: "direct main"
+    description: flutter
+    source: sdk
+    version: "0.0.0"
+  flutter_bloc:
+    dependency: "direct overridden"
+    description:
+      path: "packages/flutter_bloc"
+      ref: "59098d33f3eed63001d3170295d2bfa76fa84351"
+      resolved-ref: "59098d33f3eed63001d3170295d2bfa76fa84351"
+      url: "https://github.com/felangel/bloc"
+    source: git
+    version: "9.1.1"
+  flutter_form_builder:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: c55646b1d7f995752dbf5a9bd63da7592d342ffb
+      resolved-ref: c55646b1d7f995752dbf5a9bd63da7592d342ffb
+      url: "https://github.com/flutter-form-builder-ecosystem/flutter_form_builder"
+    source: git
+    version: "10.3.0+2"
+  flutter_hooks:
+    dependency: "direct overridden"
+    description:
+      path: "packages/flutter_hooks"
+      ref: "9a2245f922bbd0ec397562fc7dc4b22b98c9199e"
+      resolved-ref: "9a2245f922bbd0ec397562fc7dc4b22b98c9199e"
+      url: "https://github.com/rrousselGit/flutter_hooks"
+    source: git
+    version: "0.21.3+1"
+  flutter_inappwebview:
+    dependency: "direct overridden"
+    description:
+      path: flutter_inappwebview
+      ref: f67ae1f34868c7660c16a2473f53a7a7bfb6f784
+      resolved-ref: f67ae1f34868c7660c16a2473f53a7a7bfb6f784
+      url: "https://github.com/pichillilorenzo/flutter_inappwebview"
+    source: git
+    version: "6.1.5"
+  flutter_inappwebview_android:
+    dependency: "direct overridden"
+    description:
+      path: flutter_inappwebview_android
+      ref: a17ca9d0b8d8d98b53c6759768f1df4d0a058984
+      resolved-ref: a17ca9d0b8d8d98b53c6759768f1df4d0a058984
+      url: "https://github.com/pichillilorenzo/flutter_inappwebview"
+    source: git
+    version: "1.1.3"
+  flutter_inappwebview_internal_annotations:
+    dependency: "direct overridden"
+    description:
+      path: "dev_packages/flutter_inappwebview_internal_annotations"
+      ref: fa5743da2fd58377ab9251218733db0b796e4ecb
+      resolved-ref: fa5743da2fd58377ab9251218733db0b796e4ecb
+      url: "https://github.com/pichillilorenzo/flutter_inappwebview"
+    source: git
+    version: "1.3.0"
+  flutter_inappwebview_ios:
+    dependency: "direct overridden"
+    description:
+      path: flutter_inappwebview_ios
+      ref: a17ca9d0b8d8d98b53c6759768f1df4d0a058984
+      resolved-ref: a17ca9d0b8d8d98b53c6759768f1df4d0a058984
+      url: "https://github.com/pichillilorenzo/flutter_inappwebview"
+    source: git
+    version: "1.1.2"
+  flutter_inappwebview_macos:
+    dependency: "direct overridden"
+    description:
+      path: flutter_inappwebview_macos
+      ref: a17ca9d0b8d8d98b53c6759768f1df4d0a058984
+      resolved-ref: a17ca9d0b8d8d98b53c6759768f1df4d0a058984
+      url: "https://github.com/pichillilorenzo/flutter_inappwebview"
+    source: git
+    version: "1.1.2"
+  flutter_inappwebview_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: flutter_inappwebview_platform_interface
+      ref: "60f1012e804f785421878ba1ee34403458e6baf2"
+      resolved-ref: "60f1012e804f785421878ba1ee34403458e6baf2"
+      url: "https://github.com/pichillilorenzo/flutter_inappwebview"
+    source: git
+    version: "1.3.0+1"
+  flutter_inappwebview_web:
+    dependency: "direct overridden"
+    description:
+      path: flutter_inappwebview_web
+      ref: a17ca9d0b8d8d98b53c6759768f1df4d0a058984
+      resolved-ref: a17ca9d0b8d8d98b53c6759768f1df4d0a058984
+      url: "https://github.com/pichillilorenzo/flutter_inappwebview"
+    source: git
+    version: "1.1.2"
+  flutter_inappwebview_windows:
+    dependency: "direct overridden"
+    description:
+      path: flutter_inappwebview_windows
+      ref: "952aa783912c9b0fd98d01e3c2c707d97512cd63"
+      resolved-ref: "952aa783912c9b0fd98d01e3c2c707d97512cd63"
+      url: "https://github.com/pichillilorenzo/flutter_inappwebview"
+    source: git
+    version: "0.6.0"
+  flutter_local_notifications:
+    dependency: "direct overridden"
+    description:
+      path: flutter_local_notifications
+      ref: "6c7378ddb1ed7f885e1e80caa3df3bcfb0fe8707"
+      resolved-ref: "6c7378ddb1ed7f885e1e80caa3df3bcfb0fe8707"
+      url: "https://github.com/MaikuB/flutter_local_notifications"
+    source: git
+    version: "19.5.0"
+  flutter_local_notifications_linux:
+    dependency: "direct overridden"
+    description:
+      path: flutter_local_notifications_linux
+      ref: "314b432f98bcaef768468e5755317e10213a59bf"
+      resolved-ref: "314b432f98bcaef768468e5755317e10213a59bf"
+      url: "https://github.com/MaikuB/flutter_local_notifications"
+    source: git
+    version: "6.0.0"
+  flutter_local_notifications_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: flutter_local_notifications_platform_interface
+      ref: "816a1ddbf733bba3fb8d87ac3a9c2673ec15881b"
+      resolved-ref: "816a1ddbf733bba3fb8d87ac3a9c2673ec15881b"
+      url: "https://github.com/MaikuB/flutter_local_notifications"
+    source: git
+    version: "9.1.0"
+  flutter_local_notifications_windows:
+    dependency: "direct overridden"
+    description:
+      path: flutter_local_notifications_windows
+      ref: ecd66b1515d17e327a62ca4ff8e94f925e97d688
+      resolved-ref: ecd66b1515d17e327a62ca4ff8e94f925e97d688
+      url: "https://github.com/MaikuB/flutter_local_notifications"
+    source: git
+    version: "1.0.3"
+  flutter_localizations:
+    dependency: transitive
     description: flutter
     source: sdk
     version: "0.0.0"
   flutter_mobx:
     dependency: "direct main"
     description:
-      name: flutter_mobx
-      sha256: ba5e93467866a2991259dc51cffd41ef45f695c667c2b8e7b087bf24118b50fe
+      path: flutter_mobx
+      ref: "0cadcd03551baaae57788b7288e1245e6408d5cf"
+      resolved-ref: "0cadcd03551baaae57788b7288e1245e6408d5cf"
+      url: "https://github.com/mobxjs/mobx.dart"
+    source: git
+    version: "2.3.0"
+  flutter_native_splash:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "8c65117f0a4adc04f93deeb595a699a0d6dac559"
+      resolved-ref: "8c65117f0a4adc04f93deeb595a699a0d6dac559"
+      url: "https://github.com/jonbhanson/flutter_native_splash"
+    source: git
+    version: "2.4.6"
+  flutter_plugin_android_lifecycle:
+    dependency: "direct overridden"
+    description:
+      path: "packages/flutter_plugin_android_lifecycle"
+      ref: "4afc383a6db56cb969af5d8ad02a1a0220758b66"
+      resolved-ref: "4afc383a6db56cb969af5d8ad02a1a0220758b66"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.0.23"
+  flutter_riverpod:
+    dependency: "direct overridden"
+    description:
+      path: "packages/flutter_riverpod"
+      ref: eb3651b42e368fc9a227aeffc9736fdc9a82f1b7
+      resolved-ref: eb3651b42e368fc9a227aeffc9736fdc9a82f1b7
+      url: "https://github.com/rrousselGit/riverpod"
+    source: git
+    version: "3.3.2"
+  flutter_rust_bridge:
+    dependency: "direct overridden"
+    description:
+      name: flutter_rust_bridge
+      sha256: "37ef40bc6f863652e865f0b2563ea07f0d3c58d8efad803cc01933a4b2ee067e"
       url: "https://pub.dev"
     source: hosted
+    version: "2.11.1"
+  flutter_secure_storage:
+    dependency: "direct overridden"
+    description:
+      path: flutter_secure_storage
+      ref: ca897a08677edb443b366352dd7412735e098e7b
+      resolved-ref: ca897a08677edb443b366352dd7412735e098e7b
+      url: "https://github.com/cake-tech/flutter_secure_storage.git"
+    source: git
+    version: "8.1.0"
+  flutter_secure_storage_linux:
+    dependency: "direct overridden"
+    description:
+      path: flutter_secure_storage_linux
+      ref: "1355e56cd48404fdbb0848979de72ee317b0c6c9"
+      resolved-ref: "1355e56cd48404fdbb0848979de72ee317b0c6c9"
+      url: "https://github.com/mogol/flutter_secure_storage"
+    source: git
+    version: "1.2.3"
+  flutter_secure_storage_macos:
+    dependency: transitive
+    description:
+      path: flutter_secure_storage_macos
+      ref: "cake-8.1.0"
+      resolved-ref: ca897a08677edb443b366352dd7412735e098e7b
+      url: "https://github.com/cake-tech/flutter_secure_storage.git"
+    source: git
+    version: "3.0.0"
+  flutter_secure_storage_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: flutter_secure_storage_platform_interface
+      ref: f2006b6e7f294e86423b40d24d0d4bd07a643d57
+      resolved-ref: f2006b6e7f294e86423b40d24d0d4bd07a643d57
+      url: "https://github.com/mogol/flutter_secure_storage"
+    source: git
+    version: "1.1.2"
+  flutter_secure_storage_web:
+    dependency: "direct overridden"
+    description:
+      path: flutter_secure_storage_web
+      ref: dd4d5d0306468048b70c05b3008bf26565c27530
+      resolved-ref: dd4d5d0306468048b70c05b3008bf26565c27530
+      url: "https://github.com/mogol/flutter_secure_storage"
+    source: git
+    version: "1.2.1"
+  flutter_secure_storage_windows:
+    dependency: "direct overridden"
+    description:
+      name: flutter_secure_storage_windows
+      sha256: b20b07cb5ed4ed74fc567b78a72936203f587eba460af1df11281c9326cd3709
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.1.2"
+  flutter_shaders:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: e331377d58755fe914a2ce54b0f70ba34898dfdd
+      resolved-ref: e331377d58755fe914a2ce54b0f70ba34898dfdd
+      url: "https://github.com/jonahwilliams/flutter_shaders"
+    source: git
+    version: "0.1.3"
+  flutter_slidable:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "7dbeb6667bf410d9a8401f0f8412e14669e7338f"
+      resolved-ref: "7dbeb6667bf410d9a8401f0f8412e14669e7338f"
+      url: "https://github.com/letsar/flutter_slidable"
+    source: git
+    version: "3.1.2"
+  flutter_spinkit:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: bf8508db798f1e31dea152b9b762f223d90d3449
+      resolved-ref: bf8508db798f1e31dea152b9b762f223d90d3449
+      url: "https://github.com/jogboms/flutter_spinkit"
+    source: git
+    version: "5.2.2"
+  flutter_svg:
+    dependency: "direct overridden"
+    description:
+      path: "third_party/packages/flutter_svg"
+      ref: ddc9430a0080bea73c5511732f396acde1f48fe0
+      resolved-ref: ddc9430a0080bea73c5511732f396acde1f48fe0
+      url: "https://github.com/flutter/packages"
+    source: git
     version: "2.3.0"
   flutter_test:
     dependency: "direct dev"
     description: flutter
     source: sdk
     version: "0.0.0"
+  flutter_web_bluetooth:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "6a5983413acc99475cea68e6216fc8a79f6346e1"
+      resolved-ref: "6a5983413acc99475cea68e6216fc8a79f6346e1"
+      url: "https://github.com/jeroen1602/flutter_web_bluetooth"
+    source: git
+    version: "1.1.0"
+  flutter_web_plugins:
+    dependency: transitive
+    description: flutter
+    source: sdk
+    version: "0.0.0"
+  fluttertoast:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: e875d071da02fe6f3090794d1ac623093c3b7074
+      resolved-ref: e875d071da02fe6f3090794d1ac623093c3b7074
+      url: "https://github.com/PonnamKarthik/FlutterToast"
+    source: git
+    version: "8.2.12"
+  form_builder_validators:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "7a561b8aff3739d80c54c394f9b0cc9c861a01b8"
+      resolved-ref: "7a561b8aff3739d80c54c394f9b0cc9c861a01b8"
+      url: "https://github.com/flutter-form-builder-ecosystem/form_builder_validators"
+    source: git
+    version: "11.3.0"
+  freezed_annotation:
+    dependency: "direct overridden"
+    description:
+      name: freezed_annotation
+      sha256: c2e2d632dd9b8a2b7751117abcfc2b4888ecfe181bd9fca7170d9ef02e595fe2
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.4"
+  frontend_server_client:
+    dependency: "direct overridden"
+    description:
+      path: frontend_server_client
+      ref: "846608dfcd44a89bb2866f10a13f764c6ff55c3d"
+      resolved-ref: "846608dfcd44a89bb2866f10a13f764c6ff55c3d"
+      url: "https://github.com/dart-lang/webdev"
+    source: git
+    version: "4.0.0"
+  gap:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "3de231f0d908ffa83ee44df6dc1bedf1596089e4"
+      resolved-ref: "3de231f0d908ffa83ee44df6dc1bedf1596089e4"
+      url: "https://github.com/letsar/gap"
+    source: git
+    version: "3.0.1"
+  get_it:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: afa6dd3c39b68d852934be80f0540119b1e0a9a3
+      resolved-ref: afa6dd3c39b68d852934be80f0540119b1e0a9a3
+      url: "https://github.com/fluttercommunity/get_it"
+    source: git
+    version: "7.7.0"
   glob:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: glob
-      sha256: c3f1ee72c96f8f78935e18aa8cecced9ab132419e8625dc187e1c2408efc20de
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/glob"
+      ref: "92114ab8a16eef77be1cd7bad3f5af28b5b1dc63"
+      resolved-ref: "92114ab8a16eef77be1cd7bad3f5af28b5b1dc63"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "2.1.3"
-  graphs:
-    dependency: transitive
+  go_router:
+    dependency: "direct overridden"
     description:
-      name: graphs
-      sha256: "741bbf84165310a68ff28fe9e727332eef1407342fca52759cb21ad8177bb8d0"
-      url: "https://pub.dev"
-    source: hosted
+      path: "packages/go_router"
+      ref: "6d191c59e6f31c0133955c88bede437745659452"
+      resolved-ref: "6d191c59e6f31c0133955c88bede437745659452"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "14.8.1"
+  google_identity_services_web:
+    dependency: "direct overridden"
+    description:
+      path: "packages/google_identity_services_web"
+      ref: "41211cf4c9a801f8d8ad527e54062d457a7cfbff"
+      resolved-ref: "41211cf4c9a801f8d8ad527e54062d457a7cfbff"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.3.3+1"
+  googleapis_auth:
+    dependency: "direct overridden"
+    description:
+      path: googleapis_auth
+      ref: "1631558038c7e30511295512527d8ade2bd64c40"
+      resolved-ref: "1631558038c7e30511295512527d8ade2bd64c40"
+      url: "https://github.com/google/googleapis.dart"
+    source: git
+    version: "1.6.0"
+  graphs:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/graphs"
+      ref: "55dbd6e09042bc1b935c019d8e70b3f41e6b90ea"
+      resolved-ref: "55dbd6e09042bc1b935c019d8e70b3f41e6b90ea"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "2.3.2"
+  grpc:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "4f6fe9b1114aa5bd9d97e5d3b5ae2cb354804a1f"
+      resolved-ref: "4f6fe9b1114aa5bd9d97e5d3b5ae2cb354804a1f"
+      url: "https://github.com/grpc/grpc-dart"
+    source: git
+    version: "4.0.1"
+  hashlib:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "07848d0ebc5ff67dac0d2ecb638c3f4cd670d0cf"
+      resolved-ref: "07848d0ebc5ff67dac0d2ecb638c3f4cd670d0cf"
+      url: "https://github.com/bitanon/hashlib"
+    source: git
+    version: "1.19.2"
+  hashlib_codecs:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: b15b231bbced2bb076890f8cfd384f024e9eba71
+      resolved-ref: b15b231bbced2bb076890f8cfd384f024e9eba71
+      url: "https://github.com/bitanon/hashlib_codecs"
+    source: git
+    version: "2.6.0"
+  hex:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "262f0113430f7c5662f0578d86334fce0e008ea7"
+      resolved-ref: "262f0113430f7c5662f0578d86334fce0e008ea7"
+      url: "https://github.com/stevenroose/dart-hex"
+    source: git
+    version: "0.2.0"
   hive:
     dependency: "direct dev"
     description:
-      name: hive
-      sha256: "8dcf6db979d7933da8217edcec84e9df1bdb4e4edc7fc77dbd5aa74356d6d941"
-      url: "https://pub.dev"
-    source: hosted
+      path: hive
+      ref: "470473ffc1ba39f6c90f31ababe0ee63b76b69fe"
+      resolved-ref: "470473ffc1ba39f6c90f31ababe0ee63b76b69fe"
+      url: "https://github.com/hivedb/hive"
+    source: git
     version: "2.2.3"
+  hive_flutter:
+    dependency: "direct overridden"
+    description:
+      path: hive_flutter
+      ref: "335b79ffbdb6d330e19130734d59439bb4a4c80a"
+      resolved-ref: "335b79ffbdb6d330e19130734d59439bb4a4c80a"
+      url: "https://github.com/hivedb/hive"
+    source: git
+    version: "1.1.0"
+  hooks:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/hooks"
+      ref: "5e2b3d1171cabe90bae969cd098c85182c1751b3"
+      resolved-ref: "5e2b3d1171cabe90bae969cd098c85182c1751b3"
+      url: "https://github.com/dart-lang/native"
+    source: git
+    version: "2.0.2"
+  hooks_riverpod:
+    dependency: "direct overridden"
+    description:
+      path: "packages/hooks_riverpod"
+      ref: eb3651b42e368fc9a227aeffc9736fdc9a82f1b7
+      resolved-ref: eb3651b42e368fc9a227aeffc9736fdc9a82f1b7
+      url: "https://github.com/rrousselGit/riverpod"
+    source: git
+    version: "3.3.2"
+  html:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/html"
+      ref: "11f4cf7ee79632be370062dad67b7dd81bc28d55"
+      resolved-ref: "11f4cf7ee79632be370062dad67b7dd81bc28d55"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "0.15.6"
   http:
     dependency: "direct main"
     description:
-      name: http
-      sha256: "2c11f3f94c687ee9bad77c171151672986360b2b001d109814ee7140b2cf261b"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.4.0"
-  http_multi_server:
-    dependency: transitive
+      path: "pkgs/http"
+      ref: "907782f5a792e7a5b0ed92f118c0ad91f3ecde51"
+      resolved-ref: "907782f5a792e7a5b0ed92f118c0ad91f3ecde51"
+      url: "https://github.com/dart-lang/http"
+    source: git
+    version: "1.6.0"
+  http2:
+    dependency: "direct overridden"
     description:
-      name: http_multi_server
-      sha256: aa6199f908078bb1c5efb8d8638d4ae191aac11b311132c3ef48ce352fb52ef8
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/http2"
+      ref: "5e2281edd25f9addbf26242a0658d8f2dfa1134b"
+      resolved-ref: "5e2281edd25f9addbf26242a0658d8f2dfa1134b"
+      url: "https://github.com/dart-lang/http"
+    source: git
+    version: "2.3.1"
+  http_multi_server:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/http_multi_server"
+      ref: c27d6c780bae0207e938f09596c2cf8d9bb4a963
+      resolved-ref: c27d6c780bae0207e938f09596c2cf8d9bb4a963
+      url: "https://github.com/dart-lang/http"
+    source: git
     version: "3.2.2"
   http_parser:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: http_parser
-      sha256: "178d74305e7866013777bab2c3d8726205dc5a4dd935297175b19a23a2e66571"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/http_parser"
+      ref: "6ecd13a88b82c2fdc8a555f218bafb0ad0370f51"
+      resolved-ref: "6ecd13a88b82c2fdc8a555f218bafb0ad0370f51"
+      url: "https://github.com/dart-lang/http"
+    source: git
     version: "4.1.2"
+  image:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: a5cc03b65592616bb423254cdea8ce4b093b4a04
+      resolved-ref: a5cc03b65592616bb423254cdea8ce4b093b4a04
+      url: "https://github.com/brendan-duncan/image"
+    source: git
+    version: "4.8.0"
+  image_picker:
+    dependency: "direct overridden"
+    description:
+      path: "packages/image_picker/image_picker"
+      ref: "2900bc94e9912486e3454223df2683a372f4e137"
+      resolved-ref: "2900bc94e9912486e3454223df2683a372f4e137"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.2.3"
+  image_picker_android:
+    dependency: "direct overridden"
+    description:
+      path: "packages/image_picker/image_picker_android"
+      ref: "5f14a8010690b33f8f71d888dd6a3de665164e21"
+      resolved-ref: "5f14a8010690b33f8f71d888dd6a3de665164e21"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.8.13+17"
+  image_picker_for_web:
+    dependency: "direct overridden"
+    description:
+      path: "packages/image_picker/image_picker_for_web"
+      ref: "34746bb64150c7bbf319a9eee4164b4a5d733b2e"
+      resolved-ref: "34746bb64150c7bbf319a9eee4164b4a5d733b2e"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "3.1.1"
+  image_picker_ios:
+    dependency: "direct overridden"
+    description:
+      path: "packages/image_picker/image_picker_ios"
+      ref: "44a58ab4aab0b78fab2b51e0d093561be0b4964c"
+      resolved-ref: "44a58ab4aab0b78fab2b51e0d093561be0b4964c"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.8.13+6"
+  image_picker_linux:
+    dependency: "direct overridden"
+    description:
+      path: "packages/image_picker/image_picker_linux"
+      ref: b26262b5034d59c9575b708a031ecfdfe12e5118
+      resolved-ref: b26262b5034d59c9575b708a031ecfdfe12e5118
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.2.2"
+  image_picker_macos:
+    dependency: "direct overridden"
+    description:
+      path: "packages/image_picker/image_picker_macos"
+      ref: "7ebd635db5c71197877a48cc31a7edba9a3f067b"
+      resolved-ref: "7ebd635db5c71197877a48cc31a7edba9a3f067b"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.2.2+1"
+  image_picker_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/image_picker/image_picker_platform_interface"
+      ref: "501d8c9bd36577f1af17d799cb69fefd6c4b2f4b"
+      resolved-ref: "501d8c9bd36577f1af17d799cb69fefd6c4b2f4b"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.11.1"
+  image_picker_windows:
+    dependency: "direct overridden"
+    description:
+      path: "packages/image_picker/image_picker_windows"
+      ref: b26262b5034d59c9575b708a031ecfdfe12e5118
+      resolved-ref: b26262b5034d59c9575b708a031ecfdfe12e5118
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "0.2.2"
+  in_app_review:
+    dependency: "direct overridden"
+    description:
+      path: in_app_review
+      ref: a08b2fcb98c74f2fa12b5f3c61b588b763430368
+      resolved-ref: a08b2fcb98c74f2fa12b5f3c61b588b763430368
+      url: "https://github.com/britannio/in_app_review"
+    source: git
+    version: "2.0.12"
+  in_app_review_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: in_app_review_platform_interface
+      ref: "54fcef429fc6f9ed50660d23741ef7e38a684a1f"
+      resolved-ref: "54fcef429fc6f9ed50660d23741ef7e38a684a1f"
+      url: "https://github.com/britannio/in_app_review"
+    source: git
+    version: "2.0.5"
   intl:
     dependency: "direct main"
     description:
       name: intl
-      sha256: d6f56758b7d3014a48af9701c085700aac781a92a87a62b1333b46d8879661cf
+      sha256: "3df61194eb431efc39c4ceba583b95633a403f46c9fd341e550ce0bfa50e9aa5"
       url: "https://pub.dev"
     source: hosted
-    version: "0.19.0"
+    version: "0.20.2"
   io:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: io
-      sha256: dfd5a80599cf0165756e3181807ed3e77daf6dd4137caaad72d0b7931597650b
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/io"
+      ref: faf2b86b71e633e956ff1489eb60885b21fa100d
+      resolved-ref: faf2b86b71e633e956ff1489eb60885b21fa100d
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "1.0.5"
-  js:
-    dependency: transitive
+  jni:
+    dependency: "direct overridden"
     description:
-      name: js
-      sha256: f2c445dce49627136094980615a031419f7f3eb393237e4ecd97ac15dea343f3
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.6.7"
+      path: "pkgs/jni"
+      ref: "1509309cfab37765dd5fe6f7aa78d4810a412761"
+      resolved-ref: "1509309cfab37765dd5fe6f7aa78d4810a412761"
+      url: "https://github.com/dart-lang/native"
+    source: git
+    version: "1.0.0"
+  jni_flutter:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/jni_flutter"
+      ref: c7ebf689d8de2d263d260c328307be6235c16d46
+      resolved-ref: c7ebf689d8de2d263d260c328307be6235c16d46
+      url: "https://github.com/dart-lang/native"
+    source: git
+    version: "1.0.1"
   json_annotation:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: json_annotation
-      sha256: "1ce844379ca14835a50d2f019a3099f419082cfdd231cd86a142af94dd5c6bb1"
-      url: "https://pub.dev"
-    source: hosted
-    version: "4.9.0"
+      path: json_annotation
+      ref: "61e7b879b22af58f2f942ccf6c0ae81acd0cb1bc"
+      resolved-ref: "61e7b879b22af58f2f942ccf6c0ae81acd0cb1bc"
+      url: "https://github.com/google/json_serializable.dart"
+    source: git
+    version: "4.12.0"
+  json_bigint:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "5528e714cb048860a3fd700fd3f2e406828e9cd8"
+      resolved-ref: "5528e714cb048860a3fd700fd3f2e406828e9cd8"
+      url: "https://github.com/ozaner/json_bigint"
+    source: git
+    version: "3.1.0"
+  json_rpc_2:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/json_rpc_2"
+      ref: "88087ae253cab7ff9eccadb3c8cbf550ee071226"
+      resolved-ref: "88087ae253cab7ff9eccadb3c8cbf550ee071226"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "3.0.3"
+  kepler:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: e2c671389c18a5149147f598627c946c311e36b8
+      resolved-ref: e2c671389c18a5149147f598627c946c311e36b8
+      url: "https://github.com/tjcampanella/kepler"
+    source: git
+    version: "1.0.3"
+  keyboard_actions:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "5fcf96fa2965a7ec190a3d7af4224a79fa1d3e88"
+      resolved-ref: "5fcf96fa2965a7ec190a3d7af4224a79fa1d3e88"
+      url: "https://github.com/diegoveloper/flutter_keyboard_actions"
+    source: git
+    version: "4.2.1"
   leak_tracker:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: leak_tracker
-      sha256: "33e2e26bdd85a0112ec15400c8cbffea70d0f9c3407491f672a2fad47915e2de"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/leak_tracker"
+      ref: "64bae50ca89528f73d6a440c22b7e3e1713bb7f0"
+      resolved-ref: "64bae50ca89528f73d6a440c22b7e3e1713bb7f0"
+      url: "https://github.com/dart-lang/leak_tracker"
+    source: git
     version: "11.0.2"
   leak_tracker_flutter_testing:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: leak_tracker_flutter_testing
-      sha256: "1dbc140bb5a23c75ea9c4811222756104fbcd1a27173f0c34ca01e16bea473c1"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/leak_tracker_flutter_testing"
+      ref: "84d523d8ea34ecf889a3f383e206bc231af31686"
+      resolved-ref: "84d523d8ea34ecf889a3f383e206bc231af31686"
+      url: "https://github.com/dart-lang/leak_tracker"
+    source: git
     version: "3.0.10"
   leak_tracker_testing:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: leak_tracker_testing
-      sha256: "8d5a2d49f4a66b49744b23b018848400d23e54caf9463f4eb20df3eb8acb2eb1"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/leak_tracker_testing"
+      ref: "84d523d8ea34ecf889a3f383e206bc231af31686"
+      resolved-ref: "84d523d8ea34ecf889a3f383e206bc231af31686"
+      url: "https://github.com/dart-lang/leak_tracker"
+    source: git
     version: "3.0.2"
+  ledger_flutter_plus:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "7bcb00380783f8611f68f5cd63fec96261fea2c2"
+      resolved-ref: "7bcb00380783f8611f68f5cd63fec96261fea2c2"
+      url: "https://github.com/cake-tech/ledger-flutter-plus"
+    source: git
+    version: "1.5.6"
+  ledger_usb_plus:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: dad482c847c0d0eedceabbb40d3478e64b65e630
+      resolved-ref: dad482c847c0d0eedceabbb40d3478e64b65e630
+      url: "https://github.com/konstantinullrich/ledger-usb-plus"
+    source: git
+    version: "1.0.6"
+  libcrypto:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "98be84e0a2c7b423842d1fbbd2d920ff03180235"
+      resolved-ref: "98be84e0a2c7b423842d1fbbd2d920ff03180235"
+      url: "https://github.com/MrCyjaneK/libcrypto"
+    source: git
+    version: "0.2.2"
+  local_auth:
+    dependency: "direct overridden"
+    description:
+      path: "packages/local_auth/local_auth"
+      ref: db8bfed397145b7c5a1ade3c374a74053649ce12
+      resolved-ref: db8bfed397145b7c5a1ade3c374a74053649ce12
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.3.0"
+  local_auth_android:
+    dependency: "direct overridden"
+    description:
+      path: "packages/local_auth/local_auth_android"
+      ref: "1c0be204c45eea42927eb6005bb45f16a8fffb07"
+      resolved-ref: "1c0be204c45eea42927eb6005bb45f16a8fffb07"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.0.56"
+  local_auth_darwin:
+    dependency: "direct overridden"
+    description:
+      path: "packages/local_auth/local_auth_darwin"
+      ref: d3e0285a6bf353f4bed9ba01d2b37a68fa63d741
+      resolved-ref: d3e0285a6bf353f4bed9ba01d2b37a68fa63d741
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.6.1"
+  local_auth_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/local_auth/local_auth_platform_interface"
+      ref: "321a5846838d2bfa5f3dd463e3833b951da0db32"
+      resolved-ref: "321a5846838d2bfa5f3dd463e3833b951da0db32"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.1.0"
+  local_auth_windows:
+    dependency: "direct overridden"
+    description:
+      path: "packages/local_auth/local_auth_windows"
+      ref: e978e06eb9207e4bd7a56b2139b2906d3150edb5
+      resolved-ref: e978e06eb9207e4bd7a56b2139b2906d3150edb5
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.0.11"
+  logger:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "4c56353a5060f403650f0c728a6438d3db2de669"
+      resolved-ref: "4c56353a5060f403650f0c728a6438d3db2de669"
+      url: "https://github.com/SourceHorizon/logger"
+    source: git
+    version: "2.7.0"
   logging:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: logging
-      sha256: c8245ada5f1717ed44271ed1c26b8ce85ca3228fd2ffdb75468ab01979309d61
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/logging"
+      ref: "8151b9f57fa3fee10421a19ce24470e143c0dee5"
+      resolved-ref: "8151b9f57fa3fee10421a19ce24470e143c0dee5"
+      url: "https://github.com/dart-lang/core"
+    source: git
     version: "1.3.0"
-  matcher:
-    dependency: transitive
+  lottie:
+    dependency: "direct overridden"
     description:
-      name: matcher
-      sha256: dc0b7dc7651697ea4ff3e69ef44b0407ea32c487a39fff6a4004fa585e901861
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: "1eef993a7a69cd05cfcc4c9eac4f2d89ecfab2d1"
+      resolved-ref: "1eef993a7a69cd05cfcc4c9eac4f2d89ecfab2d1"
+      url: "https://github.com/xvrh/lottie-flutter"
+    source: git
+    version: "3.3.3"
+  matcher:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/matcher"
+      ref: "45e4ef287d70dad449f13d4f284f9faea2d9188b"
+      resolved-ref: "45e4ef287d70dad449f13d4f284f9faea2d9188b"
+      url: "https://github.com/dart-lang/test"
+    source: git
     version: "0.12.19"
   material_color_utilities:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: material_color_utilities
-      sha256: "9c337007e82b1889149c82ed242ed1cb24a66044e30979c44912381e9be4c48b"
-      url: "https://pub.dev"
-    source: hosted
+      path: dart
+      ref: "5d4397afe1830b09ff99c1cb3cf901038951282a"
+      resolved-ref: "5d4397afe1830b09ff99c1cb3cf901038951282a"
+      url: "https://github.com/material-foundation/material-color-utilities"
+    source: git
     version: "0.13.0"
   meta:
     dependency: transitive
@@ -399,37 +1653,131 @@ packages:
     source: hosted
     version: "1.17.0"
   mime:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: mime
-      sha256: "41a20518f0cb1256669420fdba0cd90d21561e560ac240f26ef8322e45bb7ed6"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/mime"
+      ref: "3440b74e430051304b56d4acd71b7ed30ab1855d"
+      resolved-ref: "3440b74e430051304b56d4acd71b7ed30ab1855d"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "2.0.0"
   mobx:
     dependency: "direct main"
     description:
-      name: mobx
-      sha256: "25ea9a3ee69243d578fb6288721d8eeb18550d0391c32f896d377d994154bff2"
-      url: "https://pub.dev"
-    source: hosted
+      path: mobx
+      ref: d677b8d361301b60577267703371013749b7b7de
+      resolved-ref: d677b8d361301b60577267703371013749b7b7de
+      url: "https://github.com/mobxjs/mobx.dart"
+    source: git
     version: "2.6.0"
   mobx_codegen:
     dependency: "direct dev"
     description:
-      name: mobx_codegen
-      sha256: "6529bcae074838004b58ad01fbe4966be182a176aacfb723686985986ebac19f"
-      url: "https://pub.dev"
-    source: hosted
+      path: mobx_codegen
+      ref: "39a1f18c2e76a564b5e5358426d335569bc332ec"
+      resolved-ref: "39a1f18c2e76a564b5e5358426d335569bc332ec"
+      url: "https://github.com/mobxjs/mobx.dart"
+    source: git
     version: "2.7.7"
-  nested:
-    dependency: transitive
+  mockito:
+    dependency: "direct overridden"
     description:
-      name: nested
-      sha256: "03bac4c528c64c95c722ec99280375a6f2fc708eec17c7b3f07253b626cd2a20"
-      url: "https://pub.dev"
-    source: hosted
+      path: "builder_pkgs/mockito"
+      ref: f550d53994b429f48f2b86f9c70956bf50d4e0c2
+      resolved-ref: f550d53994b429f48f2b86f9c70956bf50d4e0c2
+      url: "https://github.com/dart-lang/build"
+    source: git
+    version: "5.6.4"
+  mocktail:
+    dependency: "direct overridden"
+    description:
+      path: "packages/mocktail"
+      ref: "12989138eb6beb3d1cad330ebfd88fef005a4e3e"
+      resolved-ref: "12989138eb6beb3d1cad330ebfd88fef005a4e3e"
+      url: "https://github.com/felangel/mocktail"
+    source: git
+    version: "1.0.5"
+  msgpack_dart:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "2527c0a1e2eabf92a7f5db50983d3ee4ec71ccaa"
+      resolved-ref: "2527c0a1e2eabf92a7f5db50983d3ee4ec71ccaa"
+      url: "https://github.com/knopp/msgpack_dart"
+    source: git
+    version: "1.0.1"
+  msix:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "1ab4df346a92ef4dc7bf02fd857d2975be04d47c"
+      resolved-ref: "1ab4df346a92ef4dc7bf02fd857d2975be04d47c"
+      url: "https://github.com/YehudaKremer/msix"
+    source: git
+    version: "3.16.9"
+  mutex:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "84ca903a3ac863735e3228c75a212133621f680f"
+      resolved-ref: "84ca903a3ac863735e3228c75a212133621f680f"
+      url: "https://github.com/hoylen/dart-mutex"
+    source: git
+    version: "3.1.0"
+  nanodart:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "5c1b352fc02d94a34129f3848bedcec441c2b8c7"
+      resolved-ref: "5c1b352fc02d94a34129f3848bedcec441c2b8c7"
+      url: "https://github.com/appditto/nanodart"
+    source: git
+    version: "2.0.0"
+  native_toolchain_c:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/native_toolchain_c"
+      ref: "7dbb51d78534b3c037f3f063448cc45e5ca80a58"
+      resolved-ref: "7dbb51d78534b3c037f3f063448cc45e5ca80a58"
+      url: "https://github.com/dart-lang/native"
+    source: git
+    version: "0.19.2"
+  nested:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "23dbf54af127301839927831695800edd5cc3dc0"
+      resolved-ref: "23dbf54af127301839927831695800edd5cc3dc0"
+      url: "https://github.com/rrousselGit/nested"
+    source: git
     version: "1.0.0"
+  nm:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "6568c7666071f56177e45333c80dc1978ae14483"
+      resolved-ref: "6568c7666071f56177e45333c80dc1978ae14483"
+      url: "https://github.com/canonical/nm.dart"
+    source: git
+    version: "0.5.0"
+  node_preamble:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: ddd4f12ddddf94ad53ec17a742008c23ad666cef
+      resolved-ref: ddd4f12ddddf94ad53ec17a742008c23ad666cef
+      url: "https://github.com/mbullington/node_preamble.dart"
+    source: git
+    version: "2.0.2"
+  objective_c:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/objective_c"
+      ref: "6225660a61b77aada7d7fbb13ca031a35ce0872e"
+      resolved-ref: "6225660a61b77aada7d7fbb13ca031a35ce0872e"
+      url: "https://github.com/dart-lang/native"
+    source: git
+    version: "9.4.1"
   on_chain:
     dependency: "direct main"
     description:
@@ -440,161 +1788,610 @@ packages:
     source: git
     version: "3.7.0"
   package_config:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: package_config
-      sha256: f096c55ebb7deb7e384101542bfba8c52696c1b56fca2eb62827989ef2353bbc
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/package_config"
+      ref: "9c533582195b12ea006dc7188767b5a288b4c5c8"
+      resolved-ref: "9c533582195b12ea006dc7188767b5a288b4c5c8"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "2.2.0"
-  path:
-    dependency: transitive
+  package_info_plus:
+    dependency: "direct overridden"
     description:
-      name: path
-      sha256: "75cca69d1490965be98c73ceaea117e8a04dd21217b37b292c9ddbec0d955bc5"
-      url: "https://pub.dev"
-    source: hosted
+      path: "packages/package_info_plus/package_info_plus"
+      ref: "9f03424b7916b195ec6a4bebe4cc1a310ba40d4a"
+      resolved-ref: "9f03424b7916b195ec6a4bebe4cc1a310ba40d4a"
+      url: "https://github.com/fluttercommunity/plus_plugins"
+    source: git
+    version: "8.3.1"
+  package_info_plus_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/package_info_plus/package_info_plus_platform_interface"
+      ref: "9f03424b7916b195ec6a4bebe4cc1a310ba40d4a"
+      resolved-ref: "9f03424b7916b195ec6a4bebe4cc1a310ba40d4a"
+      url: "https://github.com/fluttercommunity/plus_plugins"
+    source: git
+    version: "3.2.1"
+  path:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/path"
+      ref: "010a343e71238b3ed7fcd55dad5869ecaa40991a"
+      resolved-ref: "010a343e71238b3ed7fcd55dad5869ecaa40991a"
+      url: "https://github.com/dart-lang/core"
+    source: git
     version: "1.9.1"
+  path_drawing:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "27ce967273429ce505962d4cf68c17a5b16b5aef"
+      resolved-ref: "27ce967273429ce505962d4cf68c17a5b16b5aef"
+      url: "https://github.com/dnfield/flutter_path_drawing"
+    source: git
+    version: "1.0.1"
+  path_parsing:
+    dependency: "direct overridden"
+    description:
+      path: "third_party/packages/path_parsing"
+      ref: "3c3181c2cfcd0557e12a95ace0e347141f63e384"
+      resolved-ref: "3c3181c2cfcd0557e12a95ace0e347141f63e384"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.1.0"
   path_provider:
     dependency: "direct main"
     description:
-      name: path_provider
-      sha256: "50c5dd5b6e1aaf6fb3a78b33f6aa3afca52bf903a8a5298f53101fdaee55bbcd"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.1.5"
+      path: "packages/path_provider/path_provider"
+      ref: aa964a3ed6d97e4e9778feed85fa9ef1255a0477
+      resolved-ref: aa964a3ed6d97e4e9778feed85fa9ef1255a0477
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.1.6"
   path_provider_android:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: path_provider_android
-      sha256: d0d310befe2c8ab9e7f393288ccbb11b60c019c6b5afc21973eeee4dda2b35e9
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.2.17"
+      path: "packages/path_provider/path_provider_android"
+      ref: f52df418da6ef2ba666112b4b9e87d9a1c43a0d0
+      resolved-ref: f52df418da6ef2ba666112b4b9e87d9a1c43a0d0
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.3.1"
   path_provider_foundation:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: path_provider_foundation
-      sha256: "4843174df4d288f5e29185bd6e72a6fbdf5a4a4602717eed565497429f179942"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.4.1"
+      path: "packages/path_provider/path_provider_foundation"
+      ref: "2ada7838737b6ea374c3ef1fffba95bd097eed92"
+      resolved-ref: "2ada7838737b6ea374c3ef1fffba95bd097eed92"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.6.0"
   path_provider_linux:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: path_provider_linux
-      sha256: f7a1fe3a634fe7734c8d3f2766ad746ae2a2884abe22e241a8b301bf5cac3279
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.2.1"
+      path: "packages/path_provider/path_provider_linux"
+      ref: af136ccab198bc7dfa25f5fa5ace23fdbcdaadc7
+      resolved-ref: af136ccab198bc7dfa25f5fa5ace23fdbcdaadc7
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.2.2"
   path_provider_platform_interface:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: path_provider_platform_interface
-      sha256: "88f5779f72ba699763fa3a3b06aa4bf6de76c8e5de842cf6f29e2e06476c2334"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.1.2"
+      path: "packages/path_provider/path_provider_platform_interface"
+      ref: aa964a3ed6d97e4e9778feed85fa9ef1255a0477
+      resolved-ref: aa964a3ed6d97e4e9778feed85fa9ef1255a0477
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.1.3"
   path_provider_windows:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: path_provider_windows
-      sha256: bd6f00dbd873bfb70d0761682da2b3a2c2fccc2b9e84c495821639601d81afe7
-      url: "https://pub.dev"
-    source: hosted
+      path: "packages/path_provider/path_provider_windows"
+      ref: "47a92dbdea9bc433779c76b404af9c5ab6fa40cc"
+      resolved-ref: "47a92dbdea9bc433779c76b404af9c5ab6fa40cc"
+      url: "https://github.com/flutter/packages"
+    source: git
     version: "2.3.0"
-  platform:
-    dependency: transitive
+  pausable_timer:
+    dependency: "direct overridden"
     description:
-      name: platform
-      sha256: "5d6b1b0036a5f331ebc77c850ebc8506cbc1e9416c27e59b439f917a902a4984"
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: "41e21b6444749a5d8cdb720128c9be66168b83cf"
+      resolved-ref: "41e21b6444749a5d8cdb720128c9be66168b83cf"
+      url: "https://github.com/llucax/pausable_timer"
+    source: git
+    version: "3.1.0+3"
+  pedantic:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: bdcb962e3d2bda31a0e6dadb58b670aa633046e9
+      resolved-ref: bdcb962e3d2bda31a0e6dadb58b670aa633046e9
+      url: "https://github.com/google/pedantic"
+    source: git
+    version: "1.11.1"
+  permission_handler:
+    dependency: "direct overridden"
+    description:
+      path: permission_handler
+      ref: "441c53c4e02ac9b6417f758495a4b04618c6e600"
+      resolved-ref: "441c53c4e02ac9b6417f758495a4b04618c6e600"
+      url: "https://github.com/baseflow/flutter-permission-handler"
+    source: git
+    version: "11.4.0"
+  permission_handler_android:
+    dependency: "direct overridden"
+    description:
+      path: permission_handler_android
+      ref: "1dd6dc265a8f7b8b8dd0dd04f7202b8c17e4aa59"
+      resolved-ref: "1dd6dc265a8f7b8b8dd0dd04f7202b8c17e4aa59"
+      url: "https://github.com/baseflow/flutter-permission-handler"
+    source: git
+    version: "12.1.0"
+  permission_handler_apple:
+    dependency: "direct overridden"
+    description:
+      path: permission_handler_apple
+      ref: "64039def31afeceeaf0ee82a33507dbf473b50a4"
+      resolved-ref: "64039def31afeceeaf0ee82a33507dbf473b50a4"
+      url: "https://github.com/baseflow/flutter-permission-handler"
+    source: git
+    version: "9.4.10"
+  permission_handler_html:
+    dependency: "direct overridden"
+    description:
+      path: permission_handler_html
+      ref: cb27a134a1818ed0b5325c3ea50a480afc44062c
+      resolved-ref: cb27a134a1818ed0b5325c3ea50a480afc44062c
+      url: "https://github.com/baseflow/flutter-permission-handler"
+    source: git
+    version: "0.1.3+5"
+  permission_handler_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: permission_handler_platform_interface
+      ref: "8627373268ec5631ac0c56afeb832509935912ca"
+      resolved-ref: "8627373268ec5631ac0c56afeb832509935912ca"
+      url: "https://github.com/baseflow/flutter-permission-handler"
+    source: git
+    version: "4.3.0"
+  permission_handler_windows:
+    dependency: "direct overridden"
+    description:
+      path: permission_handler_windows
+      ref: e0b76c2a03608dc828d9db70edc730d0e8834609
+      resolved-ref: e0b76c2a03608dc828d9db70edc730d0e8834609
+      url: "https://github.com/baseflow/flutter-permission-handler"
+    source: git
+    version: "0.2.1"
+  petitparser:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "3d3c2155df8c427027660f8ca37ddc6e7b894748"
+      resolved-ref: "3d3c2155df8c427027660f8ca37ddc6e7b894748"
+      url: "https://github.com/petitparser/dart-petitparser"
+    source: git
+    version: "6.1.0"
+  pinenacl:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "30c38f30a34137aa748217cf2d6fc978740d8da8"
+      resolved-ref: "30c38f30a34137aa748217cf2d6fc978740d8da8"
+      url: "https://github.com/ilap/pinenacl-dart"
+    source: git
+    version: "0.6.0"
+  platform:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/platform"
+      ref: "07aff972869412010a73bbe33af0909bc0536e78"
+      resolved-ref: "07aff972869412010a73bbe33af0909bc0536e78"
+      url: "https://github.com/dart-lang/core"
+    source: git
     version: "3.1.6"
   plugin_platform_interface:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: plugin_platform_interface
-      sha256: "4820fbfdb9478b1ebae27888254d445073732dae3d6ea81f0b7e06d5dedc3f02"
-      url: "https://pub.dev"
-    source: hosted
+      path: "packages/plugin_platform_interface"
+      ref: bb97da8ec627466fdb45cdd36e2c0e35dee40e9e
+      resolved-ref: bb97da8ec627466fdb45cdd36e2c0e35dee40e9e
+      url: "https://github.com/flutter/packages"
+    source: git
     version: "2.1.8"
   pointycastle:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: pointycastle
-      sha256: "4be0097fcf3fd3e8449e53730c631200ebc7b88016acecab2b0da2f0149222fe"
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: "563d5493e80519b009121d91f29007c340e92611"
+      resolved-ref: "563d5493e80519b009121d91f29007c340e92611"
+      url: "https://github.com/bcgit/pc-dart"
+    source: git
     version: "3.9.1"
+  polyseed:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "1a8280ac2b6f01d202d8bff71527fe1ce498c4ed"
+      resolved-ref: "1a8280ac2b6f01d202d8bff71527fe1ce498c4ed"
+      url: "https://github.com/cake-tech/polyseed_dart"
+    source: git
+    version: "0.0.7"
   pool:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: pool
-      sha256: "20fe868b6314b322ea036ba325e6fc0711a22948856475e2c2b6306e8ab39c2a"
+      path: "pkgs/pool"
+      ref: "042b03e8284032088f851172ab7b2aed06da1d72"
+      resolved-ref: "042b03e8284032088f851172ab7b2aed06da1d72"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "1.5.2"
+  posix:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "134c3cdeb7640ef8b10241df2a51dfc44698a39a"
+      resolved-ref: "134c3cdeb7640ef8b10241df2a51dfc44698a39a"
+      url: "https://github.com/onepub-dev/dart_posix"
+    source: git
+    version: "6.5.0"
+  process:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/process"
+      ref: "5e977d6f0698a220279a50538c89a440d56b0c44"
+      resolved-ref: "5e977d6f0698a220279a50538c89a440d56b0c44"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "5.0.5"
+  progressive_blur:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "6ec8d0ccf46b1629a46ab68f31e26df489bac958"
+      resolved-ref: "6ec8d0ccf46b1629a46ab68f31e26df489bac958"
+      url: "https://github.com/kekland/progressive_blur"
+    source: git
+    version: "0.0.2"
+  protobuf:
+    dependency: "direct overridden"
+    description:
+      name: protobuf
+      sha256: "68645b24e0716782e58948f8467fd42a880f255096a821f9e7d0ec625b00c84d"
       url: "https://pub.dev"
     source: hosted
-    version: "1.5.1"
+    version: "3.1.0"
   provider:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: provider
-      sha256: "4abbd070a04e9ddc287673bf5a030c7ca8b685ff70218720abab8b092f53dd84"
-      url: "https://pub.dev"
-    source: hosted
-    version: "6.1.5"
+      path: "packages/provider"
+      ref: "558bdcd26ddb2b922bec06e3fa0d91bc59479baf"
+      resolved-ref: "558bdcd26ddb2b922bec06e3fa0d91bc59479baf"
+      url: "https://github.com/rrousselGit/provider"
+    source: git
+    version: "6.1.5+1"
   pub_semver:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: pub_semver
-      sha256: "5bfcf68ca79ef689f8990d1160781b4bad40a3bd5e5218ad4076ddb7f4081585"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/pub_semver"
+      ref: d67cd0022095a138c66df94f100e5a129c15a65e
+      resolved-ref: d67cd0022095a138c66df94f100e5a129c15a65e
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "2.2.0"
   pubspec_parse:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: pubspec_parse
-      sha256: "0560ba233314abbed0a48a2956f7f022cce7c3e1e73df540277da7544cad4082"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/pubspec_parse"
+      ref: "070355ee7014c4d37bdc50fa2b4a597f2774f9ca"
+      resolved-ref: "070355ee7014c4d37bdc50fa2b4a597f2774f9ca"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "1.5.0"
+  qr:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "792288784e200301b323b1e36852ae60a3ac2431"
+      resolved-ref: "792288784e200301b323b1e36852ae60a3ac2431"
+      url: "https://github.com/kevmoo/qr.dart"
+    source: git
+    version: "3.0.2"
+  qr_flutter:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "cake-4.0.2"
+      resolved-ref: dced28909a82e1906e7c510ae8ca807a1658c898
+      url: "https://github.com/cake-tech/qr.flutter.git"
+    source: git
+    version: "4.0.1"
+  quick_actions:
+    dependency: "direct overridden"
+    description:
+      path: "packages/quick_actions/quick_actions"
+      ref: "8238e1c5ada8c6a99f7fb6087484b52face33721"
+      resolved-ref: "8238e1c5ada8c6a99f7fb6087484b52face33721"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.1.0"
+  quick_actions_android:
+    dependency: "direct overridden"
+    description:
+      path: "packages/quick_actions/quick_actions_android"
+      ref: c05ab81dddf0f145c57b43df80903ce17ba84baf
+      resolved-ref: c05ab81dddf0f145c57b43df80903ce17ba84baf
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.0.30"
+  quick_actions_ios:
+    dependency: "direct overridden"
+    description:
+      path: "packages/quick_actions/quick_actions_ios"
+      ref: "7ae082a7f6cd1bc6a219c6ab0adf27a3d8ffdc23"
+      resolved-ref: "7ae082a7f6cd1bc6a219c6ab0adf27a3d8ffdc23"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.2.4"
+  quick_actions_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/quick_actions/quick_actions_platform_interface"
+      ref: "761812665448c7e5a1bd5810aeabfac1ac027038"
+      resolved-ref: "761812665448c7e5a1bd5810aeabfac1ac027038"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.1.0"
+  quiver:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "6ec3568dee63ae02e8676e28a6df0157f4d20e84"
+      resolved-ref: "6ec3568dee63ae02e8676e28a6df0157f4d20e84"
+      url: "https://github.com/google/quiver-dart"
+    source: git
+    version: "3.2.2"
   rational:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: rational
-      sha256: cb808fb6f1a839e6fc5f7d8cb3b0a10e1db48b3be102de73938c627f0b636336
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: "09b5adc5be7a27c349a36b73d0d616b133ad8730"
+      resolved-ref: "09b5adc5be7a27c349a36b73d0d616b133ad8730"
+      url: "https://github.com/a14n/dart-rational"
+    source: git
     version: "2.2.3"
+  record_use:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/record_use"
+      ref: abe17706806e8aa3cdafcbdab02cbbb5d1d2f884
+      resolved-ref: abe17706806e8aa3cdafcbdab02cbbb5d1d2f884
+      url: "https://github.com/dart-lang/native"
+    source: git
+    version: "0.6.0"
+  rive:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "2dbfe918a3d38340f378ab2734b1c97ebcb4ab26"
+      resolved-ref: "2dbfe918a3d38340f378ab2734b1c97ebcb4ab26"
+      url: "https://github.com/MrCyjaneK/rive-flutter-no-lfs"
+    source: git
+    version: "0.13.20"
+  rive_common:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "9457422fce3f1524437f6a1429200f048931a2fe"
+      resolved-ref: "9457422fce3f1524437f6a1429200f048931a2fe"
+      url: "https://github.com/MrCyjaneK/rive_common"
+    source: git
+    version: "0.4.15"
+  riverpod:
+    dependency: "direct overridden"
+    description:
+      path: "packages/riverpod"
+      ref: eb3651b42e368fc9a227aeffc9736fdc9a82f1b7
+      resolved-ref: eb3651b42e368fc9a227aeffc9736fdc9a82f1b7
+      url: "https://github.com/rrousselGit/riverpod"
+    source: git
+    version: "3.3.2"
+  riverpod_annotation:
+    dependency: "direct overridden"
+    description:
+      path: "packages/riverpod_annotation"
+      ref: eb3651b42e368fc9a227aeffc9736fdc9a82f1b7
+      resolved-ref: eb3651b42e368fc9a227aeffc9736fdc9a82f1b7
+      url: "https://github.com/rrousselGit/riverpod"
+    source: git
+    version: "4.0.3"
+  rxdart:
+    dependency: "direct overridden"
+    description:
+      path: "packages/rxdart"
+      ref: "6852efa646198d8a75fcaee52a5227682f8016e7"
+      resolved-ref: "6852efa646198d8a75fcaee52a5227682f8016e7"
+      url: "https://github.com/ReactiveX/rxdart"
+    source: git
+    version: "0.28.0"
+  searchable_listview:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "87c203ac2737c3103929e2a2cd0f23becc4c3334"
+      resolved-ref: "87c203ac2737c3103929e2a2cd0f23becc4c3334"
+      url: "https://github.com/koukibadr/Searchable-Listview"
+    source: git
+    version: "2.19.5"
+  sec:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "1a53c7983d0e8b5e3842eff85cebc27fd474d8f0"
+      resolved-ref: "1a53c7983d0e8b5e3842eff85cebc27fd474d8f0"
+      url: "https://github.com/xclud/dart_sec"
+    source: git
+    version: "1.1.0"
+  sha3:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "397bbad592061863d0aec3ff50a54ffa84552dab"
+      resolved-ref: "397bbad592061863d0aec3ff50a54ffa84552dab"
+      url: "https://github.com/maoxs2/dart_sha3"
+    source: git
+    version: "0.2.0"
+  share_plus:
+    dependency: "direct overridden"
+    description:
+      path: "packages/share_plus/share_plus"
+      ref: "8e5fab7bfb1685f5a56f53020a49b2ff5bece25d"
+      resolved-ref: "8e5fab7bfb1685f5a56f53020a49b2ff5bece25d"
+      url: "https://github.com/fluttercommunity/plus_plugins"
+    source: git
+    version: "10.1.4"
+  share_plus_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/share_plus/share_plus_platform_interface"
+      ref: b5d24a0e3927314e50be041c9f5b7da487d69313
+      resolved-ref: b5d24a0e3927314e50be041c9f5b7da487d69313
+      url: "https://github.com/fluttercommunity/plus_plugins"
+    source: git
+    version: "5.0.2"
+  shared_preferences:
+    dependency: "direct overridden"
+    description:
+      path: "packages/shared_preferences/shared_preferences"
+      ref: "064b0b26568728342a550dc876b0a0e0f2fbaa84"
+      resolved-ref: "064b0b26568728342a550dc876b0a0e0f2fbaa84"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.5.3"
+  shared_preferences_android:
+    dependency: "direct overridden"
+    description:
+      path: "packages/shared_preferences/shared_preferences_android"
+      ref: "371106fe7d9864a157fc9366f57d0b0e64fab932"
+      resolved-ref: "371106fe7d9864a157fc9366f57d0b0e64fab932"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.4.23"
+  shared_preferences_foundation:
+    dependency: "direct overridden"
+    description:
+      path: "packages/shared_preferences/shared_preferences_foundation"
+      ref: "18b9cc5f2b0820cb6164f0150958ba76db75c61a"
+      resolved-ref: "18b9cc5f2b0820cb6164f0150958ba76db75c61a"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.5.6"
+  shared_preferences_linux:
+    dependency: "direct overridden"
+    description:
+      path: "packages/shared_preferences/shared_preferences_linux"
+      ref: cdd6e1368ffdf6a4fc9c0c11b72cfc5388f90f2d
+      resolved-ref: cdd6e1368ffdf6a4fc9c0c11b72cfc5388f90f2d
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.4.1"
+  shared_preferences_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/shared_preferences/shared_preferences_platform_interface"
+      ref: "371106fe7d9864a157fc9366f57d0b0e64fab932"
+      resolved-ref: "371106fe7d9864a157fc9366f57d0b0e64fab932"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.4.2"
+  shared_preferences_web:
+    dependency: "direct overridden"
+    description:
+      path: "packages/shared_preferences/shared_preferences_web"
+      ref: cb4fb13e19756cbbcb523bc33fbf7b7a5923e787
+      resolved-ref: cb4fb13e19756cbbcb523bc33fbf7b7a5923e787
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.4.3"
+  shared_preferences_windows:
+    dependency: "direct overridden"
+    description:
+      path: "packages/shared_preferences/shared_preferences_windows"
+      ref: cdd6e1368ffdf6a4fc9c0c11b72cfc5388f90f2d
+      resolved-ref: cdd6e1368ffdf6a4fc9c0c11b72cfc5388f90f2d
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.4.1"
   shelf:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: shelf
-      sha256: e7dd780a7ffb623c57850b33f43309312fc863fb6aa3d276a754bb299839ef12
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/shelf"
+      ref: "2536c15a562cb183dabbc628824a215663830325"
+      resolved-ref: "2536c15a562cb183dabbc628824a215663830325"
+      url: "https://github.com/dart-lang/shelf"
+    source: git
     version: "1.4.2"
-  shelf_web_socket:
-    dependency: transitive
+  shelf_packages_handler:
+    dependency: "direct overridden"
     description:
-      name: shelf_web_socket
-      sha256: "3632775c8e90d6c9712f883e633716432a27758216dfb61bd86a8321c0580925"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/shelf_packages_handler"
+      ref: "25861e55406c1f66cce066b6ed575f420b480e45"
+      resolved-ref: "25861e55406c1f66cce066b6ed575f420b480e45"
+      url: "https://github.com/dart-lang/shelf"
+    source: git
+    version: "3.0.2"
+  shelf_static:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/shelf_static"
+      ref: "0bb44cb7b54f856c4c20ff00eed7f006d865bb3e"
+      resolved-ref: "0bb44cb7b54f856c4c20ff00eed7f006d865bb3e"
+      url: "https://github.com/dart-lang/shelf"
+    source: git
+    version: "1.1.3"
+  shelf_web_socket:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/shelf_web_socket"
+      ref: "2a7442f7d6d3e63fdc7b387128619b263dcb7e78"
+      resolved-ref: "2a7442f7d6d3e63fdc7b387128619b263dcb7e78"
+      url: "https://github.com/dart-lang/shelf"
+    source: git
     version: "3.0.0"
+  showcaseview:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "9435913231082286a3774b0c26aa80e6d1ee5d0c"
+      resolved-ref: "9435913231082286a3774b0c26aa80e6d1ee5d0c"
+      url: "https://github.com/simformsolutions/flutter_showcaseview"
+    source: git
+    version: "4.0.1"
   sky_engine:
     dependency: transitive
     description: flutter
     source: sdk
     version: "0.0.0"
+  smooth_page_indicator:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "519df3304d58c9d77e91725318076bc3aaa6e852"
+      resolved-ref: "519df3304d58c9d77e91725318076bc3aaa6e852"
+      url: "https://github.com/Milad-Akarie/smooth_page_indicator"
+    source: git
+    version: "1.2.1"
   socks5_proxy:
     dependency: "direct main"
     description:
       path: "."
       ref: "27ad7c2efae8d7460325c74b90f660085cbd0685"
       resolved-ref: "27ad7c2efae8d7460325c74b90f660085cbd0685"
-      url: "https://github.com/LacticWhale/socks_dart"
+      url: "https://github.com/LacticWhale/socks_dart.git"
     source: git
     version: "2.1.0"
   socks_socket:
@@ -606,142 +2403,249 @@ packages:
       url: "https://github.com/sneurlax/socks_socket"
     source: git
     version: "1.1.1"
+  solana:
+    dependency: "direct overridden"
+    description:
+      path: "packages/solana"
+      ref: ab60e9d4c7d7271037597154ad2a835812054ed6
+      resolved-ref: ab60e9d4c7d7271037597154ad2a835812054ed6
+      url: "https://github.com/espresso-cash/espresso-cash-public"
+    source: git
+    version: "0.31.2+1"
   source_gen:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: source_gen
-      sha256: ec37cc0e6694374cbef59ed79685572c870a54ede6fa30a3e420feb3adffea02
-      url: "https://pub.dev"
-    source: hosted
+      path: source_gen
+      ref: c2e8b82255b6362428099474ed0601d4e78c7735
+      resolved-ref: c2e8b82255b6362428099474ed0601d4e78c7735
+      url: "https://github.com/dart-lang/source_gen"
+    source: git
     version: "4.2.3"
-  source_span:
-    dependency: transitive
+  source_map_stack_trace:
+    dependency: "direct overridden"
     description:
-      name: source_span
-      sha256: "254ee5351d6cb365c859e20ee823c3bb479bf4a293c22d17a9f1bf144ce86f7c"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.10.1"
+      path: "pkgs/source_map_stack_trace"
+      ref: "56db6f3d085fa4e70b0286b30989654a5db90c94"
+      resolved-ref: "56db6f3d085fa4e70b0286b30989654a5db90c94"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "2.1.2"
+  source_maps:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/source_maps"
+      ref: db47a844e03cbd076ac7e5a0f4f46cadcba28da8
+      resolved-ref: db47a844e03cbd076ac7e5a0f4f46cadcba28da8
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "0.10.13"
+  source_span:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/source_span"
+      ref: e501121027c0a9014161ff79cbf519c1813e3153
+      resolved-ref: e501121027c0a9014161ff79cbf519c1813e3153
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "1.10.2"
   sqflite:
     dependency: "direct main"
     description:
-      name: sqflite
-      sha256: "2d7299468485dca85efeeadf5d38986909c5eb0cd71fd3db2c2f000e6c9454bb"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.4.1"
+      path: sqflite
+      ref: "4fb96487de8baa14d199c3f9cb9d106ac0a797b7"
+      resolved-ref: "4fb96487de8baa14d199c3f9cb9d106ac0a797b7"
+      url: "https://github.com/tekartik/sqflite"
+    source: git
+    version: "2.4.2+1"
   sqflite_android:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: sqflite_android
-      sha256: "78f489aab276260cdd26676d2169446c7ecd3484bbd5fead4ca14f3ed4dd9ee3"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.4.0"
+      path: sqflite_android
+      ref: c732156691aa472ac049e5d3a459355ac3673a66
+      resolved-ref: c732156691aa472ac049e5d3a459355ac3673a66
+      url: "https://github.com/tekartik/sqflite"
+    source: git
+    version: "2.4.2+3"
   sqflite_common:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: sqflite_common
-      sha256: "761b9740ecbd4d3e66b8916d784e581861fd3c3553eda85e167bc49fdb68f709"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.5.4+6"
+      path: sqflite_common
+      ref: "8bb3038e6c65317b4bd0cd4fca40d574225b0c17"
+      resolved-ref: "8bb3038e6c65317b4bd0cd4fca40d574225b0c17"
+      url: "https://github.com/tekartik/sqflite"
+    source: git
+    version: "2.5.8"
   sqflite_common_ffi:
     dependency: "direct main"
     description:
-      name: sqflite_common_ffi
-      sha256: "883dd810b2b49e6e8c3b980df1829ef550a94e3f87deab5d864917d27ca6bf36"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.3.4+4"
+      path: sqflite_common_ffi
+      ref: c732156691aa472ac049e5d3a459355ac3673a66
+      resolved-ref: c732156691aa472ac049e5d3a459355ac3673a66
+      url: "https://github.com/tekartik/sqflite"
+    source: git
+    version: "2.4.0+3"
   sqflite_darwin:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: sqflite_darwin
-      sha256: "22adfd9a2c7d634041e96d6241e6e1c8138ca6817018afc5d443fef91dcefa9c"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.4.1+1"
+      path: sqflite_darwin
+      ref: "4fb96487de8baa14d199c3f9cb9d106ac0a797b7"
+      resolved-ref: "4fb96487de8baa14d199c3f9cb9d106ac0a797b7"
+      url: "https://github.com/tekartik/sqflite"
+    source: git
+    version: "2.4.2"
   sqflite_platform_interface:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: sqflite_platform_interface
-      sha256: "8dd4515c7bdcae0a785b0062859336de775e8c65db81ae33dd5445f35be61920"
-      url: "https://pub.dev"
-    source: hosted
+      path: sqflite_platform_interface
+      ref: a75f9bd4d8a1be013f374e01de2fa3298c54d4ab
+      resolved-ref: a75f9bd4d8a1be013f374e01de2fa3298c54d4ab
+      url: "https://github.com/tekartik/sqflite"
+    source: git
     version: "2.4.0"
   sqlite3:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: sqlite3
-      sha256: f393d92c71bdcc118d6203d07c991b9be0f84b1a6f89dd4f7eed348131329924
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.9.0"
+      path: sqlite3
+      ref: "4a752b1a4281e315ec50a6535212cb4c9183356e"
+      resolved-ref: "4a752b1a4281e315ec50a6535212cb4c9183356e"
+      url: "https://github.com/simolus3/sqlite3.dart"
+    source: git
+    version: "3.3.4"
   sqlite3_flutter_libs:
     dependency: "direct main"
     description:
-      name: sqlite3_flutter_libs
-      sha256: "69c80d812ef2500202ebd22002cbfc1b6565e9ff56b2f971e757fac5d42294df"
-      url: "https://pub.dev"
-    source: hosted
+      path: sqlite3_flutter_libs
+      ref: "808a60becaa3f9fae41e0590b853c3283b5f6afb"
+      resolved-ref: "808a60becaa3f9fae41e0590b853c3283b5f6afb"
+      url: "https://github.com/simolus3/sqlite3.dart"
+    source: git
     version: "0.5.40"
   stack_trace:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: stack_trace
-      sha256: "8b27215b45d22309b5cddda1aa2b19bdfec9df0e765f2de506401c071d38d1b1"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/stack_trace"
+      ref: "07648c8269244506d83c15dc8cc50aa53d24bf35"
+      resolved-ref: "07648c8269244506d83c15dc8cc50aa53d24bf35"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "1.12.1"
-  stream_channel:
-    dependency: transitive
+  state_notifier:
+    dependency: "direct overridden"
     description:
-      name: stream_channel
-      sha256: "969e04c80b8bcdf826f8f16579c7b14d780458bd97f56d107d3950fdbeef059d"
-      url: "https://pub.dev"
-    source: hosted
+      path: "packages/state_notifier"
+      ref: "061abfc682881d5da4716b211cd4e7d41805a9ac"
+      resolved-ref: "061abfc682881d5da4716b211cd4e7d41805a9ac"
+      url: "https://github.com/rrousselGit/state_notifier"
+    source: git
+    version: "1.0.0"
+  stream_channel:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/stream_channel"
+      ref: "5265a85f307ce7be94553378589205df97736a1b"
+      resolved-ref: "5265a85f307ce7be94553378589205df97736a1b"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "2.1.4"
   stream_transform:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: stream_transform
-      sha256: ad47125e588cfd37a9a7f86c7d6356dde8dfe89d071d293f80ca9e9273a33871
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/stream_transform"
+      ref: "46cc745458f93bdbd39972a925d7530e57f84f5c"
+      resolved-ref: "46cc745458f93bdbd39972a925d7530e57f84f5c"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "2.1.1"
   string_scanner:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: string_scanner
-      sha256: "921cd31725b72fe181906c6a94d987c78e3b98c2e205b397ea399d4054872b43"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/string_scanner"
+      ref: "3815ff3fd2aee5212586c3fc4d2bcf08584c98f3"
+      resolved-ref: "3815ff3fd2aee5212586c3fc4d2bcf08584c98f3"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "1.4.1"
+  sync_http:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "39509d69fd5a9c3da46eab48fcafdf62e6ad4580"
+      resolved-ref: "39509d69fd5a9c3da46eab48fcafdf62e6ad4580"
+      url: "https://github.com/google/sync_http.dart"
+    source: git
+    version: "0.3.1"
   synchronized:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: synchronized
-      sha256: "69fe30f3a8b04a0be0c15ae6490fc859a78ef4c43ae2dd5e8a623d45bfcf9225"
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.3.0+3"
+      path: synchronized
+      ref: "7719f4eeb7a136feb8a4d7d361323fa4ebba0252"
+      resolved-ref: "7719f4eeb7a136feb8a4d7d361323fa4ebba0252"
+      url: "https://github.com/tekartik/synchronized.dart"
+    source: git
+    version: "3.4.0+1"
   term_glyph:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: term_glyph
-      sha256: "7f554798625ea768a7518313e58f83891c7f5024f88e46e7182a4558850a4b8e"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/term_glyph"
+      ref: c90e95b1f2a130b2e951466719b28c3d13b8dab5
+      resolved-ref: c90e95b1f2a130b2e951466719b28c3d13b8dab5
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "1.2.2"
-  test_api:
-    dependency: transitive
+  test:
+    dependency: "direct overridden"
     description:
-      name: test_api
-      sha256: "8161c84903fd860b26bfdefb7963b3f0b68fee7adea0f59ef805ecca346f0c7a"
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/test"
+      ref: "45e4ef287d70dad449f13d4f284f9faea2d9188b"
+      resolved-ref: "45e4ef287d70dad449f13d4f284f9faea2d9188b"
+      url: "https://github.com/dart-lang/test"
+    source: git
+    version: "1.30.0"
+  test_api:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/test_api"
+      ref: "45e4ef287d70dad449f13d4f284f9faea2d9188b"
+      resolved-ref: "45e4ef287d70dad449f13d4f284f9faea2d9188b"
+      url: "https://github.com/dart-lang/test"
+    source: git
     version: "0.7.10"
+  test_core:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/test_core"
+      ref: "45e4ef287d70dad449f13d4f284f9faea2d9188b"
+      resolved-ref: "45e4ef287d70dad449f13d4f284f9faea2d9188b"
+      url: "https://github.com/dart-lang/test"
+    source: git
+    version: "0.6.16"
+  timeago:
+    dependency: "direct overridden"
+    description:
+      path: "packages/timeago"
+      ref: "09b909f511386b1f8ffabb8361e55cac516fda58"
+      resolved-ref: "09b909f511386b1f8ffabb8361e55cac516fda58"
+      url: "https://github.com/andresaraujo/timeago.dart"
+    source: git
+    version: "3.7.1"
+  timezone:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "64db18e450c10247e23ee36546865007b01cf135"
+      resolved-ref: "64db18e450c10247e23ee36546865007b01cf135"
+      url: "https://github.com/srawlins/timezone"
+    source: git
+    version: "0.10.1"
+  toastification:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "4f1068f5265a0d189aee6881d125e8a35adec74f"
+      resolved-ref: "4f1068f5265a0d189aee6881d125e8a35adec74f"
+      url: "https://github.com/payam-zahedi/toastification"
+    source: git
+    version: "3.2.0"
   torch_dart:
     dependency: "direct main"
     description:
@@ -750,36 +2654,193 @@ packages:
     source: path
     version: "0.0.1"
   tuple:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: tuple
-      sha256: a97ce2013f240b2f3807bcbaf218765b6f301c3eff91092bcfa23a039e7dd151
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: "91bcce6e0672c4b071d270aafde5cd86103668dd"
+      resolved-ref: "91bcce6e0672c4b071d270aafde5cd86103668dd"
+      url: "https://github.com/google/tuple.dart"
+    source: git
     version: "2.0.2"
   typed_data:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: typed_data
-      sha256: f9049c039ebfeb4cf7a7104a675823cd72dba8297f264b6637062516699fa006
-      url: "https://pub.dev"
-    source: hosted
+      path: "pkgs/typed_data"
+      ref: "5ed932323581a4791672c25fe154c622b535c264"
+      resolved-ref: "5ed932323581a4791672c25fe154c622b535c264"
+      url: "https://github.com/dart-lang/core"
+    source: git
     version: "1.4.0"
+  uni_links_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: uni_links_platform_interface
+      ref: "22b1e1d9e27462e03b0f268de395ea7428b628c1"
+      resolved-ref: "22b1e1d9e27462e03b0f268de395ea7428b628c1"
+      url: "https://github.com/avioli/uni_links"
+    source: git
+    version: "1.0.0"
+  uni_links_web:
+    dependency: "direct overridden"
+    description:
+      path: uni_links_web
+      ref: "5118b93dce2d6fd766aae537537abb7675217633"
+      resolved-ref: "5118b93dce2d6fd766aae537537abb7675217633"
+      url: "https://github.com/avioli/uni_links"
+    source: git
+    version: "0.1.0"
+  universal_ble:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: f7044558ad111a156987614971e08c583c80175c
+      resolved-ref: f7044558ad111a156987614971e08c583c80175c
+      url: "https://github.com/cake-tech/universal_ble.git"
+    source: git
+    version: "1.2.0"
+  universal_io:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: ed92942d149674621e7ae4ac46325e55ecee9368
+      resolved-ref: ed92942d149674621e7ae4ac46325e55ecee9368
+      url: "https://github.com/dart-io-packages/universal_io"
+    source: git
+    version: "2.3.1"
+  universal_platform:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: f4fc405630cdd541d78457b0b4521b89456ea068
+      resolved-ref: f4fc405630cdd541d78457b0b4521b89456ea068
+      url: "https://github.com/gskinnerTeam/flutter-universal-platform"
+    source: git
+    version: "1.1.0"
   unorm_dart:
     dependency: "direct main"
     description:
-      name: unorm_dart
-      sha256: "23d8bf65605401a6a32cff99435fed66ef3dab3ddcad3454059165df46496a3b"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.3.0"
-  vector_math:
-    dependency: transitive
+      path: "."
+      ref: "3301bdc74e9644c69201db31e0daefb24fd10cd8"
+      resolved-ref: "3301bdc74e9644c69201db31e0daefb24fd10cd8"
+      url: "https://github.com/yshrsmz/unorm-dart"
+    source: git
+    version: "0.3.2"
+  url_launcher:
+    dependency: "direct overridden"
     description:
-      name: vector_math
-      sha256: d530bd74fea330e6e364cda7a85019c434070188383e1cd8d9777ee586914c5b
-      url: "https://pub.dev"
-    source: hosted
+      path: "packages/url_launcher/url_launcher"
+      ref: "3fe6a0149acebc9cb8707cf508d13f59fc372986"
+      resolved-ref: "3fe6a0149acebc9cb8707cf508d13f59fc372986"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "6.3.2"
+  url_launcher_android:
+    dependency: "direct overridden"
+    description:
+      path: "packages/url_launcher/url_launcher_android"
+      ref: "7287c7b7f1d51e8842f49df46dbd0af3bd1c1077"
+      resolved-ref: "7287c7b7f1d51e8842f49df46dbd0af3bd1c1077"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "6.3.14"
+  url_launcher_ios:
+    dependency: "direct overridden"
+    description:
+      path: "packages/url_launcher/url_launcher_ios"
+      ref: "9cac0573363b7bbe6bf32aca44582fb75ee67521"
+      resolved-ref: "9cac0573363b7bbe6bf32aca44582fb75ee67521"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "6.4.1"
+  url_launcher_linux:
+    dependency: "direct overridden"
+    description:
+      path: "packages/url_launcher/url_launcher_linux"
+      ref: "73d2f3eb966d36a44cbb943ea0e96dda3a2f8da2"
+      resolved-ref: "73d2f3eb966d36a44cbb943ea0e96dda3a2f8da2"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "3.1.1"
+  url_launcher_macos:
+    dependency: "direct overridden"
+    description:
+      path: "packages/url_launcher/url_launcher_macos"
+      ref: "18b9cc5f2b0820cb6164f0150958ba76db75c61a"
+      resolved-ref: "18b9cc5f2b0820cb6164f0150958ba76db75c61a"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "3.2.5"
+  url_launcher_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: "packages/url_launcher/url_launcher_platform_interface"
+      ref: ef349bec8ee9d5fa3f69d73aa78ab9bb84ae0aa7
+      resolved-ref: ef349bec8ee9d5fa3f69d73aa78ab9bb84ae0aa7
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.3.2"
+  url_launcher_web:
+    dependency: "direct overridden"
+    description:
+      path: "packages/url_launcher/url_launcher_web"
+      ref: "67ec0d36293eb963590e0606c8bede379be4d142"
+      resolved-ref: "67ec0d36293eb963590e0606c8bede379be4d142"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "2.4.3"
+  url_launcher_windows:
+    dependency: "direct overridden"
+    description:
+      path: "packages/url_launcher/url_launcher_windows"
+      ref: "18b9cc5f2b0820cb6164f0150958ba76db75c61a"
+      resolved-ref: "18b9cc5f2b0820cb6164f0150958ba76db75c61a"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "3.1.5"
+  uuid:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: e849db38617478daa401078eea4b5078822c5ec9
+      resolved-ref: e849db38617478daa401078eea4b5078822c5ec9
+      url: "https://github.com/Daegalus/dart-uuid"
+    source: git
+    version: "4.5.3"
+  vector_graphics:
+    dependency: "direct overridden"
+    description:
+      path: "packages/vector_graphics"
+      ref: ade10cafbad7dae826a7641a2cb759f8f8865f52
+      resolved-ref: ade10cafbad7dae826a7641a2cb759f8f8865f52
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.2.2"
+  vector_graphics_codec:
+    dependency: "direct overridden"
+    description:
+      path: "packages/vector_graphics_codec"
+      ref: "11a9fa8bf6e5a49d02aef0ba5c5a95037a2acbc3"
+      resolved-ref: "11a9fa8bf6e5a49d02aef0ba5c5a95037a2acbc3"
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.1.13"
+  vector_graphics_compiler:
+    dependency: "direct overridden"
+    description:
+      path: "packages/vector_graphics_compiler"
+      ref: a71b87dd4a0cc717c976cc6ad280e0822fd58419
+      resolved-ref: a71b87dd4a0cc717c976cc6ad280e0822fd58419
+      url: "https://github.com/flutter/packages"
+    source: git
+    version: "1.2.6"
+  vector_math:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "13f185f7e97d559e003f5ac79201da12f9a01049"
+      resolved-ref: "13f185f7e97d559e003f5ac79201da12f9a01049"
+      url: "https://github.com/google/vector_math.dart"
+    source: git
     version: "2.2.0"
   vm_service:
     dependency: transitive
@@ -789,54 +2850,158 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "15.0.0"
+  wakelock_plus:
+    dependency: "direct overridden"
+    description:
+      path: wakelock_plus
+      ref: "098b9983b3c27b039654684a737458ff20531dfd"
+      resolved-ref: "098b9983b3c27b039654684a737458ff20531dfd"
+      url: "https://github.com/fluttercommunity/wakelock_plus"
+    source: git
+    version: "1.3.3"
+  wakelock_plus_platform_interface:
+    dependency: "direct overridden"
+    description:
+      path: wakelock_plus_platform_interface
+      ref: "7ef9d30a2ac089441ebe1297d1b51a6c8785e6ce"
+      resolved-ref: "7ef9d30a2ac089441ebe1297d1b51a6c8785e6ce"
+      url: "https://github.com/fluttercommunity/wakelock_plus"
+    source: git
+    version: "1.5.1"
+  wallet:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "2dc6b4cc5cf016131d96d0881c81b0954ca9c756"
+      resolved-ref: "2dc6b4cc5cf016131d96d0881c81b0954ca9c756"
+      url: "https://github.com/xclud/dart_wallet"
+    source: git
+    version: "0.0.13"
   watcher:
     dependency: "direct overridden"
     description:
-      name: watcher
-      sha256: "69da27e49efa56a15f8afe8f4438c4ec02eff0a117df1b22ea4aad194fe1c104"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.1"
+      path: "pkgs/watcher"
+      ref: "67a0fea10d8402d427aca8aff95cdc3b16004fc2"
+      resolved-ref: "67a0fea10d8402d427aca8aff95cdc3b16004fc2"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "1.2.1"
   web:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: web
-      sha256: "868d88a33d8a87b18ffc05f9f030ba328ffefba92d6c127917a2ba740f9cfe4a"
-      url: "https://pub.dev"
-    source: hosted
+      path: web
+      ref: "222164b5010cb0324d4132666f1d43750ffc6448"
+      resolved-ref: "222164b5010cb0324d4132666f1d43750ffc6448"
+      url: "https://github.com/dart-lang/web"
+    source: git
     version: "1.1.1"
-  web_socket:
-    dependency: transitive
+  web3dart:
+    dependency: "direct overridden"
     description:
-      name: web_socket
-      sha256: "34d64019aa8e36bf9842ac014bb5d2f5586ca73df5e4d9bf5c936975cae6982c"
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: cake
+      resolved-ref: aa3f932dbf54eda651b7bd01ad00204acf998bd0
+      url: "https://github.com/cake-tech/web3dart.git"
+    source: git
+    version: "2.7.2"
+  web_socket:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/web_socket"
+      ref: "31da3556357cd9ba9205e20c9299a1d48c149382"
+      resolved-ref: "31da3556357cd9ba9205e20c9299a1d48c149382"
+      url: "https://github.com/dart-lang/http"
+    source: git
     version: "1.0.1"
   web_socket_channel:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
       name: web_socket_channel
       sha256: d645757fb0f4773d602444000a8131ff5d48c9e47adfe9772652dd1a4f2d45c8
       url: "https://pub.dev"
     source: hosted
     version: "3.0.3"
+  webdriver:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: e84e9ccbee3e0c38a149b7d964eb7ab6ccc78384
+      resolved-ref: e84e9ccbee3e0c38a149b7d964eb7ab6ccc78384
+      url: "https://github.com/google/webdriver.dart"
+    source: git
+    version: "3.1.0"
+  webkit_inspection_protocol:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "82f0c1c46dfdba5edf7c5fa84456233121dd69e1"
+      resolved-ref: "82f0c1c46dfdba5edf7c5fa84456233121dd69e1"
+      url: "https://github.com/google/webkit_inspection_protocol.dart"
+    source: git
+    version: "1.2.1"
+  win32:
+    dependency: "direct overridden"
+    description:
+      path: "packages/win32"
+      ref: "64b0a07ab7e1e3e7db6fca60c6b121d6cfd73709"
+      resolved-ref: "64b0a07ab7e1e3e7db6fca60c6b121d6cfd73709"
+      url: "https://github.com/halildurmus/win32"
+    source: git
+    version: "5.15.0"
+  win32_registry:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: fd20025f9b6f0ce6937b3e7e4b923e51ae11e40f
+      resolved-ref: fd20025f9b6f0ce6937b3e7e4b923e51ae11e40f
+      url: "https://github.com/halildurmus/win32_registry"
+    source: git
+    version: "1.1.5"
+  x25519:
+    dependency: "direct overridden"
+    description:
+      path: "."
+      ref: "61b636d53e03cd12c9d9f728f8be6821fb6e2581"
+      resolved-ref: "61b636d53e03cd12c9d9f728f8be6821fb6e2581"
+      url: "https://github.com/Tougee/curve25519"
+    source: git
+    version: "0.1.1"
   xdg_directories:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: xdg_directories
-      sha256: "7a3f37b05d989967cdddcbb571f1ea834867ae2faa29725fd085180e0883aa15"
-      url: "https://pub.dev"
-    source: hosted
+      path: "packages/xdg_directories"
+      ref: b33972233ecb894f2fd3d61a74dd1c300fac10c2
+      resolved-ref: b33972233ecb894f2fd3d61a74dd1c300fac10c2
+      url: "https://github.com/flutter/packages"
+    source: git
     version: "1.1.0"
-  yaml:
-    dependency: transitive
+  xml:
+    dependency: "direct overridden"
     description:
-      name: yaml
-      sha256: b9da305ac7c39faa3f030eccd175340f968459dae4af175130b3fc47e40d76ce
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: "83796f3dd0923590561d9d169d6ee2db46580099"
+      resolved-ref: "83796f3dd0923590561d9d169d6ee2db46580099"
+      url: "https://github.com/renggli/dart-xml"
+    source: git
+    version: "6.5.0"
+  yaml:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/yaml"
+      ref: "27f829e3752382beae9deb1e87029f9ed52ef32e"
+      resolved-ref: "27f829e3752382beae9deb1e87029f9ed52ef32e"
+      url: "https://github.com/dart-lang/tools"
+    source: git
     version: "3.1.3"
+  yaml_edit:
+    dependency: "direct overridden"
+    description:
+      path: "pkgs/yaml_edit"
+      ref: "119a499068a903222fbbefdea18ea59efdd417b9"
+      resolved-ref: "119a499068a903222fbbefdea18ea59efdd417b9"
+      url: "https://github.com/dart-lang/tools"
+    source: git
+    version: "2.2.4"
 sdks:
   dart: ">=3.9.0 <4.0.0"
-  flutter: ">=3.27.0"
+  flutter: ">=3.3.0"
